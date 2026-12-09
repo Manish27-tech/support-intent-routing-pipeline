@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Queue / Router</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="grid-bg"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">→</span> QUEUE <b>/</b> ROUTER</div>
+      <div class="top-meta">
+        <span class="pill">classical NLP</span>
+        <span id="model-name" class="muted">loading…</span>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="intro">
+        <p class="eyebrow">word + char TF-IDF · message shape · 4 support queues</p>
+        <h1>Send every ticket<br /><em>to the right desk.</em></h1>
+        <p class="lede">
+          Paste a support message. The router weighs word and character n-grams,
+          message shape and urgency language, then assigns it to billing,
+          shipping, account or technical — with the token evidence behind the call.
+        </p>
+        <div id="metrics" class="metrics"></div>
+        <div class="queues">
+          <span><i class="dot billing"></i>billing</span>
+          <span><i class="dot shipping"></i>shipping</span>
+          <span><i class="dot account"></i>account</span>
+          <span><i class="dot technical"></i>technical</span>
+        </div>
+      </section>
+
+      <section class="panel compose">
+        <div class="panel-head">
+          <h2>Ticket intake</h2>
+          <span class="status"><i></i> ready</span>
+        </div>
+        <label class="sr-only" for="ticket">Support ticket text</label>
+        <textarea id="ticket" maxlength="5000" placeholder="Example: I was charged twice for my subscription and need a refund..."></textarea>
+        <div class="compose-foot">
+          <span id="char-count" class="muted small">0 / 5000</span>
+          <button id="route" class="primary" disabled>Route ticket <span>→</span></button>
+        </div>
+        <div class="examples-head">
+          <span class="muted small">Reference tickets</span>
+          <span class="muted small">click to load</span>
+        </div>
+        <div id="examples" class="examples"></div>
+        <div id="error" class="error hidden"></div>
+      </section>
+
+      <section id="result-panel" class="panel result hidden" aria-live="polite">
+        <div class="panel-head">
+          <h2>Routing decision</h2>
+          <span id="verdict-pill" class="verdict-pill">—</span>
+        </div>
+        <div class="verdict">
+          <span id="verdict-label" class="verdict-label">—</span>
+          <div class="confidence">
+            <span class="muted small">confidence</span>
+            <strong id="confidence-value">—</strong>
+          </div>
+        </div>
+        <p id="verdict-copy" class="verdict-copy"></p>
+
+        <div class="bars">
+          <div class="bars-head"><span>Queue probability</span><span>0 → 1</span></div>
+          <div id="probability-bars"></div>
+        </div>
+
+        <div class="detail-grid">
+          <div>
+            <h3>Token evidence</h3>
+            <div id="tokens" class="tokens"></div>
+          </div>
+          <div>
+            <h3>Message shape</h3>
+            <dl id="diagnostics"></dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Queue / Router</span>
+      <span>synthetic benchmark · route real tickets with a reviewed model</span>
+    </footer>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
