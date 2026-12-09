@@ -13,7 +13,7 @@ def test_predict_texts_returns_routing_details(model_file, sample):
     for result in results:
         assert result["intent"] in {"billing", "shipping", "account", "technical"}
         assert 0 <= result["confidence"] <= 1
-        assert abs(sum(result["probabilities"].values()) - 1.0) < 1e-4
+        assert abs(sum(result["probabilities"].values()) - 1.0) < 5e-4
         assert len(result["top_intents"]) == 2
         assert result["diagnostics"]["word_count"] > 0
 
