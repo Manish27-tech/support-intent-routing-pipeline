@@ -1,0 +1,1500 @@
+{"text": "Good morning, Please resend the shipment because the box arrived damaged. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hello, My account was signed out on every device and I cannot reset the password. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hi support team, I am locked out because two-factor authentication is not working. Please help.", "label": 2, "split": "train"}
+{"text": "Hi support team, The latest version freezes after I open the dashboard. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hey there, I keep getting error E8492 when exporting a report. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Chrome. Thanks.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The latest version freezes after I open the dashboard. Thanks.", "label": 3, "split": "train"}
+{"text": "Hello, Order B28844 is late and I need it by this weekend. Thanks.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Please resend the verification email to my new address. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, The security code never arrives when I try to sign in.", "label": 2, "split": "train"}
+{"text": "Hello, I am locked out because two-factor authentication is not working. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "I need help. Part of my order is missing from the box that arrived today. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hey there, Please delete my old profile and merge it with this account. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. The courier left my parcel at the wrong door yesterday. Any update would help.", "label": 1, "split": "train"}
+{"text": "Following up again: I need to update my phone number for account recovery. Please respond today.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Where is my package? Tracking for order C52795 has not updated in 12 days. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Good morning, The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "train"}
+{"text": "Hey there, Data is not refreshing after I save a record. Please respond today.", "label": 3, "split": "train"}
+{"text": "Urgent: Can you explain the extra fee on my card statement this month? Please help.", "label": 0, "split": "train"}
+{"text": "Good morning, Order G28775 is late and I need it by Friday.", "label": 1, "split": "train"}
+{"text": "Good morning, The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Uploads hang at 90 percent and then fail.", "label": 3, "split": "train"}
+{"text": "Hi support team, I am locked out because two-factor authentication is not working. Please help.", "label": 2, "split": "train"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hello, I need a refund because the discount code was not applied to C14081. Any update would help.", "label": 0, "split": "train"}
+{"text": "Push notifications stopped working after the update. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hello, The security code never arrives when I try to sign in. Thanks.", "label": 2, "split": "train"}
+{"text": "I cannot log in to my account after changing my password.", "label": 2, "split": "train"}
+{"text": "I need help. Please resend the verification email to my new address. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Can you change the shipping address for order B61583 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. My account was signed out on every device and I cannot reset the password. Any update would help.", "label": 2, "split": "train"}
+{"text": "Following up again: Why did the price of team account increase on my latest invoice? Any update would help.", "label": 0, "split": "train"}
+{"text": "Urgent: Why did the price of Starter plan increase on my latest invoice? Any update would help.", "label": 0, "split": "train"}
+{"text": "I need help. Please resend the verification email to my new address. Thanks.", "label": 2, "split": "train"}
+{"text": "Following up again: I keep getting error E7033 when exporting a report. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, Someone accessed my account without permission. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hello, Can you change the shipping address for order A98363 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, I cancelled my subscription in September but the payment still went through. Any update would help.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. The latest version freezes after I open the dashboard.", "label": 3, "split": "train"}
+{"text": "Hi support team, Can you explain the extra fee on my card statement this month? Please help.", "label": 0, "split": "train"}
+{"text": "Hi support team, I need a refund because the discount code was not applied to F70012. Please help.", "label": 0, "split": "train"}
+{"text": "Hi support team, My invoice for Pro plan shows $125.46, but I only authorized $54.38.", "label": 0, "split": "train"}
+{"text": "Hey there, Stop my recurring payment and cancel the Starter plan plan.", "label": 0, "split": "train"}
+{"text": "I need help. Payment failed but the money still left my bank account. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hi support team, Where is my package? Tracking for order G77174 has not updated in 5 days. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "I need help. I cancelled my subscription in November but the payment still went through. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hi support team, The courier left my parcel at the wrong door yesterday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "I need help. Please resend the shipment because the box arrived damaged.", "label": 1, "split": "train"}
+{"text": "Hello, I am locked out because two-factor authentication is not working. Please help.", "label": 2, "split": "train"}
+{"text": "Hello, Please resend the verification email to my new address. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hello, Order E10407 is late and I need it by Friday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Good morning, Why did the price of Starter plan increase on my latest invoice? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Urgent: The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "train"}
+{"text": "Following up again: Why did the price of premium add-on increase on my latest invoice? Please help.", "label": 0, "split": "train"}
+{"text": "Good morning, I need a refund because the discount code was not applied to F67372. Any update would help.", "label": 0, "split": "train"}
+{"text": "Good morning, Data is not refreshing after I save a record. Please help.", "label": 3, "split": "train"}
+{"text": "Hi support team, Please resend the verification email to my new address. Thanks.", "label": 2, "split": "train"}
+{"text": "Following up again: Why did the price of team account increase on my latest invoice? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hey there, I want to upgrade to express delivery for order A54558. Please help.", "label": 1, "split": "train"}
+{"text": "Urgent: I cannot connect to the API from the mobile app. Please respond today.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Why did the price of Pro plan increase on my latest invoice? Please help.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Where is my package? Tracking for order G38503 has not updated in 9 days. Thanks.", "label": 1, "split": "train"}
+{"text": "Hey there, Can you change the shipping address for order E29119 before dispatch? Please respond today.", "label": 1, "split": "train"}
+{"text": "Hi support team, I want to upgrade to express delivery for order G58905.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Stop my recurring payment and cancel the Pro plan plan. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Following up again: Can you change the shipping address for order G89244 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "Good morning, I need a refund because the discount code was not applied to B65353. Please help.", "label": 0, "split": "train"}
+{"text": "Hey there, I need a refund because the discount code was not applied to C88282. Any update would help.", "label": 0, "split": "train"}
+{"text": "Following up again: Stop my recurring payment and cancel the annual subscription plan. Thanks.", "label": 0, "split": "train"}
+{"text": "I keep getting error E1514 when exporting a report. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hey there, Sync fails with error E1548 on my Android phone. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hi support team, Please delete my old profile and merge it with this account. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Urgent: The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Following up again: The courier left my parcel at the wrong door yesterday. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hi support team, The integration returns a timeout error every few minutes. Thanks.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Good morning, I am locked out because two-factor authentication is not working. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, The integration returns a timeout error every few minutes. Thanks.", "label": 3, "split": "train"}
+{"text": "Urgent: Why did the price of annual subscription increase on my latest invoice? Thanks.", "label": 0, "split": "train"}
+{"text": "Hello, Please resend the shipment because the box arrived damaged. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Urgent: The app crashes when I upload a PDF file larger than 25 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hi support team, I cancelled my subscription in June but the payment still went through. Please help.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Order H25674 is late and I need it by this weekend. Please help.", "label": 1, "split": "train"}
+{"text": "Hi support team, I need a refund because the discount code was not applied to C70150. Please respond today.", "label": 0, "split": "train"}
+{"text": "I need help. I need to update my phone number for account recovery.", "label": 2, "split": "train"}
+{"text": "Hi support team, Please resend the verification email to my new address. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Following up again: I cancelled my subscription in January but the payment still went through. Please respond today.", "label": 0, "split": "train"}
+{"text": "I need help. Data is not refreshing after I save a record. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hey there, I cannot log in to my account after changing my password. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard. Thanks.", "label": 3, "split": "train"}
+{"text": "Hi support team, I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Why did the price of annual subscription increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, Uploads hang at 90 percent and then fail. Any update would help.", "label": 3, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Chrome. Thanks.", "label": 3, "split": "train"}
+{"text": "Hey there, The integration returns a timeout error every few minutes. Please respond today.", "label": 3, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, Stop my recurring payment and cancel the premium add-on plan. Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: My invoice for Starter plan shows $433.70, but I only authorized $240.64. Any update would help.", "label": 0, "split": "train"}
+{"text": "I need help. Where is my package? Tracking for order B59434 has not updated in 13 days. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hi support team, I cannot log in to my account after changing my password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hi support team, I cancelled my subscription in March but the payment still went through. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "The latest version freezes after I open the dashboard. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hey there, I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Please delete my old profile and merge it with this account. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Good morning, I was charged twice for order C76046 and need a refund of $157.29. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hello, Payment failed but the money still left my bank account. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "I need help. Stop my recurring payment and cancel the premium add-on plan.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. My delivery was marked as delivered but nothing arrived at my address.", "label": 1, "split": "train"}
+{"text": "I need help. Stop my recurring payment and cancel the Starter plan plan. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hi support team, Can I schedule a new delivery window for this weekend? Any update would help.", "label": 1, "split": "train"}
+{"text": "Following up again: I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Someone accessed my account without permission. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hey there, I cancelled my subscription in June but the payment still went through. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hello, Stop my recurring payment and cancel the annual subscription plan. Please help.", "label": 0, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Why did the price of annual subscription increase on my latest invoice? Thanks.", "label": 0, "split": "train"}
+{"text": "I need help. The web page shows a blank screen in Edge. Thanks.", "label": 3, "split": "train"}
+{"text": "Hey there, My account was signed out on every device and I cannot reset the password.", "label": 2, "split": "train"}
+{"text": "Hello, Please delete my old profile and merge it with this account. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "I need help. Payment failed but the money still left my bank account. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Good morning, I keep getting error E1824 when exporting a report. Please help.", "label": 3, "split": "train"}
+{"text": "Urgent: I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "train"}
+{"text": "The app crashes when I upload a PDF file larger than 250 MB. Please help.", "label": 3, "split": "train"}
+{"text": "Hi support team, Push notifications stopped working after the update. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Following up again: Part of my order is missing from the box that arrived today. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Following up again: Order C84086 is late and I need it by Wednesday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hello, Can you unlock my account after too many login attempts? Any update would help.", "label": 2, "split": "train"}
+{"text": "I need help. The courier left my parcel at the wrong door yesterday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Following up again: I cannot log in to my account after changing my password. Please help.", "label": 2, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account.", "label": 0, "split": "train"}
+{"text": "Hello, Please resend the shipment because the box arrived damaged. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hey there, Push notifications stopped working after the update. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hello, Please resend the verification email to my new address. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I need help. Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "How do I change the email address linked to my profile? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hello, Please delete my old profile and merge it with this account. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Urgent: My invoice for premium add-on shows $320.25, but I only authorized $208.33. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hey there, How do I change the email address linked to my profile? Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hello, Please resend the shipment because the box arrived damaged. Please help.", "label": 1, "split": "train"}
+{"text": "Following up again: Please resend the shipment because the box arrived damaged. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hello, Sync fails with error E3430 on my Windows laptop. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel.", "label": 1, "split": "train"}
+{"text": "Hey there, The app crashes when I upload a CSV file larger than 250 MB. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. I need a refund because the discount code was not applied to A90980. Can you look into this?", "label": 0, "split": "train"}
+{"text": "I need help. Please email a VAT invoice for order C18609 to my billing contact. Please respond today.", "label": 0, "split": "train"}
+{"text": "Following up again: I cancelled my subscription in January but the payment still went through. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, Why did the price of annual subscription increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "I need help. I cancelled my subscription in November but the payment still went through. Please help.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hello, Tracking says in transit but the courier cannot find my parcel. Please respond today.", "label": 1, "split": "train"}
+{"text": "Following up again: The integration returns a timeout error every few minutes. Thanks.", "label": 3, "split": "train"}
+{"text": "Hey there, How do I change the email address linked to my profile? Thanks.", "label": 2, "split": "train"}
+{"text": "Following up again: Data is not refreshing after I save a record. Please respond today.", "label": 3, "split": "train"}
+{"text": "Following up again: I cancelled my subscription in September but the payment still went through. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, Please email a VAT invoice for order C32280 to my billing contact.", "label": 0, "split": "train"}
+{"text": "Hey there, Payment failed but the money still left my bank account. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: Please email a VAT invoice for order C58193 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Following up again: Please resend the shipment because the box arrived damaged. Please respond today.", "label": 1, "split": "train"}
+{"text": "Following up again: I cannot log in to my account after changing my password. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hi support team, Can you change the shipping address for order G13453 before dispatch? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Urgent: Stop my recurring payment and cancel the team account plan.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Someone accessed my account without permission. Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Can I schedule a new delivery window for tomorrow? Can you look into this?", "label": 1, "split": "train"}
+{"text": "I need help. The latest version freezes after I open the dashboard. Any update would help.", "label": 3, "split": "train"}
+{"text": "The security code never arrives when I try to sign in. Any update would help.", "label": 2, "split": "train"}
+{"text": "Data is not refreshing after I save a record. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hi support team, I want to upgrade to express delivery for order F81527. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Urgent: Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "train"}
+{"text": "I need help. Order F72771 is late and I need it by Monday. Please respond today.", "label": 1, "split": "train"}
+{"text": "I need help. The latest version freezes after I open the dashboard.", "label": 3, "split": "train"}
+{"text": "Hey there, The integration returns a timeout error every few minutes. Thanks.", "label": 3, "split": "train"}
+{"text": "I need help. Tracking says in transit but the courier cannot find my parcel. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Urgent: Can I schedule a new delivery window for Friday? Please help.", "label": 1, "split": "train"}
+{"text": "Stop my recurring payment and cancel the premium add-on plan. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Urgent: I was charged twice for order F88265 and need a refund of $121.03. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Urgent: The courier left my parcel at the wrong door yesterday. Thanks.", "label": 1, "split": "train"}
+{"text": "Hi support team, I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Urgent: I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "train"}
+{"text": "I need help. Uploads hang at 90 percent and then fail. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hello, How do I change the email address linked to my profile? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. I need a refund because the discount code was not applied to A39218. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hello, I keep getting error E7420 when exporting a report.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. The courier left my parcel at the wrong door yesterday.", "label": 1, "split": "train"}
+{"text": "Following up again: The app crashes when I upload a PDF file larger than 10 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hey there, The security code never arrives when I try to sign in. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hello, I am locked out because two-factor authentication is not working.", "label": 2, "split": "train"}
+{"text": "Good morning, Please update my billing address and resend the receipt for F60868. Please respond today.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Why did the price of annual subscription increase on my latest invoice? Can you look into this?", "label": 0, "split": "train"}
+{"text": "Can I schedule a new delivery window for Friday? Please help.", "label": 1, "split": "train"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? Please respond today.", "label": 2, "split": "train"}
+{"text": "I need help. I need to update my phone number for account recovery.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. My invoice for Pro plan shows $77.81, but I only authorized $218.50. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hello, I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Firefox. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hi support team, Can you explain the extra fee on my card statement this month? Please help.", "label": 0, "split": "train"}
+{"text": "Urgent: Can you explain the extra fee on my card statement this month? Can you look into this?", "label": 0, "split": "train"}
+{"text": "Urgent: I cannot log in to my account after changing my password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. Payment failed but the money still left my bank account. Please help.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. I need a refund because the discount code was not applied to A73277. Any update would help.", "label": 0, "split": "train"}
+{"text": "I need help. Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "I need help. My invoice for team account shows $167.83, but I only authorized $187.84. Thanks.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Please email a VAT invoice for order E33957 to my billing contact. Please help.", "label": 0, "split": "train"}
+{"text": "Hello, Why did the price of Starter plan increase on my latest invoice? Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, Sync fails with error E4175 on my tablet. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hi support team, Push notifications stopped working after the update.", "label": 3, "split": "train"}
+{"text": "Hey there, Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hi support team, Stop my recurring payment and cancel the team account plan. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hey there, I need a refund because the discount code was not applied to B95191. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "train"}
+{"text": "I need help. Where is my package? Tracking for order F40781 has not updated in 2 days.", "label": 1, "split": "train"}
+{"text": "Urgent: My invoice for Starter plan shows $344.32, but I only authorized $200.61.", "label": 0, "split": "train"}
+{"text": "Hi support team, How do I change the email address linked to my profile? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. My account was signed out on every device and I cannot reset the password. Thanks.", "label": 2, "split": "train"}
+{"text": "Following up again: The courier left my parcel at the wrong door yesterday. Any update would help.", "label": 1, "split": "train"}
+{"text": "Urgent: Please delete my old profile and merge it with this account. Please respond today.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. My delivery was marked as delivered but nothing arrived at my address. Please help.", "label": 1, "split": "train"}
+{"text": "I need help. Sync fails with error E9101 on my Android phone. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hey there, I want to upgrade to express delivery for order C37637. Any update would help.", "label": 1, "split": "train"}
+{"text": "Good morning, How do I change the email address linked to my profile? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Good morning, Please email a VAT invoice for order D23090 to my billing contact. Any update would help.", "label": 0, "split": "train"}
+{"text": "Good morning, Can I schedule a new delivery window for Wednesday? Please help.", "label": 1, "split": "train"}
+{"text": "Urgent: I am locked out because two-factor authentication is not working. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "Urgent: Sync fails with error E5002 on my Windows laptop. Any update would help.", "label": 3, "split": "train"}
+{"text": "Urgent: Someone accessed my account without permission. Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. My account was signed out on every device and I cannot reset the password. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hey there, I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hey there, The app crashes when I upload a XLSX file larger than 50 MB. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hello, Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "Hi support team, I cannot log in to my account after changing my password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. The web page shows a blank screen in Chrome. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hi support team, I was charged twice for order G53449 and need a refund of $362.30. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Good morning, Data is not refreshing after I save a record. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Following up again: Can you change the shipping address for order D87566 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "Hi support team, My invoice for annual subscription shows $320.30, but I only authorized $190.20. Please help.", "label": 0, "split": "train"}
+{"text": "Good morning, Can you change the shipping address for order A22934 before dispatch? Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: Sync fails with error E1981 on my iPhone. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I need to update my phone number for account recovery. Please respond today.", "label": 2, "split": "train"}
+{"text": "Good morning, Sync fails with error E5294 on my tablet. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hey there, Can you explain the extra fee on my card statement this month? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "I need help. I cancelled my subscription in September but the payment still went through. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hello, I need to update my phone number for account recovery. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hi support team, Please update my billing address and resend the receipt for F51879.", "label": 0, "split": "train"}
+{"text": "Hello, The web page shows a blank screen in Edge. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hi support team, Where is my package? Tracking for order A91185 has not updated in 12 days. Please help.", "label": 1, "split": "train"}
+{"text": "Hi support team, Can you unlock my account after too many login attempts? Please help.", "label": 2, "split": "train"}
+{"text": "I need help. Sync fails with error E6243 on my MacBook. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Good morning, Why did the price of annual subscription increase on my latest invoice? Thanks.", "label": 0, "split": "train"}
+{"text": "Good morning, Can I schedule a new delivery window for Friday? Please help.", "label": 1, "split": "train"}
+{"text": "Following up again: My invoice for Pro plan shows $355.84, but I only authorized $135.78. Please help.", "label": 0, "split": "train"}
+{"text": "Uploads hang at 90 percent and then fail. Thanks.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The app crashes when I upload a CSV file larger than 250 MB. Thanks.", "label": 3, "split": "train"}
+{"text": "Urgent: I cannot connect to the API from the mobile app.", "label": 3, "split": "train"}
+{"text": "Hello, Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "train"}
+{"text": "I need help. Can I schedule a new delivery window for Wednesday? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Good morning, Please resend the verification email to my new address. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: Please email a VAT invoice for order A75278 to my billing contact. Please respond today.", "label": 0, "split": "train"}
+{"text": "I need help. I cannot log in to my account after changing my password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I need help. The app crashes when I upload a CSV file larger than 25 MB. Thanks.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hello, Can you change the shipping address for order E45870 before dispatch? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Good morning, The latest version freezes after I open the dashboard.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Please resend the verification email to my new address.", "label": 2, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Urgent: Uploads hang at 90 percent and then fail. Any update would help.", "label": 3, "split": "train"}
+{"text": "Where is my package? Tracking for order D12592 has not updated in 3 days. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hi support team, I want to upgrade to express delivery for order D10935. Please help.", "label": 1, "split": "train"}
+{"text": "Hi support team, I need a refund because the discount code was not applied to A16572. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "I need help. Part of my order is missing from the box that arrived today. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hi support team, Why did the price of Pro plan increase on my latest invoice? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hello, The courier left my parcel at the wrong door yesterday. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "I need help. The app crashes when I upload a CSV file larger than 250 MB. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hi support team, Why did the price of premium add-on increase on my latest invoice? Please respond today.", "label": 0, "split": "train"}
+{"text": "Please email a VAT invoice for order D40539 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Urgent: My invoice for Pro plan shows $134.28, but I only authorized $44.94.", "label": 0, "split": "train"}
+{"text": "Data is not refreshing after I save a record. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hello, I was charged twice for order F36097 and need a refund of $149.47. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hey there, Can you explain the extra fee on my card statement this month? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order E29316.", "label": 1, "split": "train"}
+{"text": "Hello, The security code never arrives when I try to sign in. Thanks.", "label": 2, "split": "train"}
+{"text": "Hey there, Please update my billing address and resend the receipt for G84963. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order A96765 to my billing contact. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hey there, I keep getting error E7566 when exporting a report. Any update would help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I was charged twice for order G50306 and need a refund of $62.26. Any update would help.", "label": 0, "split": "train"}
+{"text": "Urgent: My invoice for Starter plan shows $301.70, but I only authorized $224.62. Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Hey there, Please update my billing address and resend the receipt for E35525. Please respond today.", "label": 0, "split": "train"}
+{"text": "The security code never arrives when I try to sign in. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Urgent: I am locked out because two-factor authentication is not working.", "label": 2, "split": "train"}
+{"text": "Urgent: Data is not refreshing after I save a record. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hey there, Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "Can you change the shipping address for order H76752 before dispatch? Any update would help.", "label": 1, "split": "train"}
+{"text": "Please update my billing address and resend the receipt for G17685.", "label": 0, "split": "train"}
+{"text": "Hello, I cancelled my subscription in June but the payment still went through.", "label": 0, "split": "train"}
+{"text": "Hey there, Push notifications stopped working after the update. Please help.", "label": 3, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order F97819 to my billing contact. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hey there, Please resend the verification email to my new address. Thanks.", "label": 2, "split": "train"}
+{"text": "Following up again: Please delete my old profile and merge it with this account. Any update would help.", "label": 2, "split": "train"}
+{"text": "Urgent: I need a refund because the discount code was not applied to C70249. Can you look into this?", "label": 0, "split": "train"}
+{"text": "I need help. Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "Hello, The latest version freezes after I open the dashboard. Please help.", "label": 3, "split": "train"}
+{"text": "Can I schedule a new delivery window for Monday? Thanks.", "label": 1, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order F38705 to my billing contact. Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: Can you change the shipping address for order E85989 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hello, I need to update my phone number for account recovery. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hey there, My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel. Please help.", "label": 1, "split": "train"}
+{"text": "I want to upgrade to express delivery for order B43162. Thanks.", "label": 1, "split": "train"}
+{"text": "Hi support team, Why did the price of team account increase on my latest invoice? Please respond today.", "label": 0, "split": "train"}
+{"text": "Following up again: I need to update my phone number for account recovery. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hello, The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "train"}
+{"text": "Urgent: My delivery was marked as delivered but nothing arrived at my address. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hello, The web page shows a blank screen in Firefox. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The security code never arrives when I try to sign in. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Good morning, The courier left my parcel at the wrong door yesterday. Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, Why did the price of team account increase on my latest invoice? Please help.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. How do I change the email address linked to my profile? Thanks.", "label": 2, "split": "train"}
+{"text": "Hey there, I need to update my phone number for account recovery. Please help.", "label": 2, "split": "train"}
+{"text": "Good morning, The latest version freezes after I open the dashboard. Thanks.", "label": 3, "split": "train"}
+{"text": "I need help. Please email a VAT invoice for order D75444 to my billing contact. Any update would help.", "label": 0, "split": "train"}
+{"text": "Following up again: Order C28056 is late and I need it by this weekend. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hello, Please delete my old profile and merge it with this account.", "label": 2, "split": "train"}
+{"text": "Hi support team, I keep getting error E7512 when exporting a report.", "label": 3, "split": "train"}
+{"text": "Following up again: Sync fails with error E3318 on my Android phone.", "label": 3, "split": "train"}
+{"text": "How do I change the email address linked to my profile? Please respond today.", "label": 2, "split": "train"}
+{"text": "Following up again: I keep getting error E9779 when exporting a report. Please respond today.", "label": 3, "split": "train"}
+{"text": "Please delete my old profile and merge it with this account. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I need help. Payment failed but the money still left my bank account. Any update would help.", "label": 0, "split": "train"}
+{"text": "Good morning, Can you explain the extra fee on my card statement this month? Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: Order H93422 is late and I need it by this weekend. Any update would help.", "label": 1, "split": "train"}
+{"text": "I cancelled my subscription in November but the payment still went through. Thanks.", "label": 0, "split": "train"}
+{"text": "Good morning, I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "train"}
+{"text": "Urgent: I keep getting error E5376 when exporting a report. Thanks.", "label": 3, "split": "train"}
+{"text": "Stop my recurring payment and cancel the annual subscription plan. Any update would help.", "label": 0, "split": "train"}
+{"text": "Good morning, Why did the price of Pro plan increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "I need help. Please resend the verification email to my new address.", "label": 2, "split": "train"}
+{"text": "Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "train"}
+{"text": "Hello, Please resend the verification email to my new address. Please respond today.", "label": 2, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hello, Tracking says in transit but the courier cannot find my parcel. Can you look into this?", "label": 1, "split": "train"}
+{"text": "The web page shows a blank screen in Firefox. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The latest version freezes after I open the dashboard. Thanks.", "label": 3, "split": "train"}
+{"text": "I need help. The app crashes when I upload a CSV file larger than 250 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hi support team, My invoice for Starter plan shows $276.64, but I only authorized $184.53. Any update would help.", "label": 0, "split": "train"}
+{"text": "I need help. I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hello, Stop my recurring payment and cancel the Pro plan plan. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hi support team, I cannot log in to my account after changing my password.", "label": 2, "split": "train"}
+{"text": "Hey there, The web page shows a blank screen in Edge. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard.", "label": 3, "split": "train"}
+{"text": "Urgent: The courier left my parcel at the wrong door yesterday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hello, Uploads hang at 90 percent and then fail.", "label": 3, "split": "train"}
+{"text": "I want to upgrade to express delivery for order G53610.", "label": 1, "split": "train"}
+{"text": "Hello, My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: Payment failed but the money still left my bank account. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, The security code never arrives when I try to sign in. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hello, My account was signed out on every device and I cannot reset the password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Good morning, Where is my package? Tracking for order C47750 has not updated in 10 days. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: I cannot log in to my account after changing my password. Please help.", "label": 2, "split": "train"}
+{"text": "Hello, Tracking says in transit but the courier cannot find my parcel. Please help.", "label": 1, "split": "train"}
+{"text": "Hello, I need a refund because the discount code was not applied to B15596. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel.", "label": 1, "split": "train"}
+{"text": "Following up again: Please delete my old profile and merge it with this account. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: Payment failed but the money still left my bank account. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Urgent: Please resend the shipment because the box arrived damaged. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: The web page shows a blank screen in Chrome. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hey there, The web page shows a blank screen in Firefox. Please respond today.", "label": 3, "split": "train"}
+{"text": "Following up again: Please resend the shipment because the box arrived damaged. Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, My invoice for annual subscription shows $452.59, but I only authorized $55.06. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hi support team, Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Hi support team, The integration returns a timeout error every few minutes. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Stop my recurring payment and cancel the premium add-on plan. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Good morning, The web page shows a blank screen in Firefox. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hello, Please delete my old profile and merge it with this account. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. I was charged twice for order H23566 and need a refund of $424.43. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "train"}
+{"text": "Hey there, The web page shows a blank screen in Safari. Please respond today.", "label": 3, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Please delete my old profile and merge it with this account. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hello, Can you unlock my account after too many login attempts?", "label": 2, "split": "train"}
+{"text": "Good morning, I cannot log in to my account after changing my password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Urgent: The app crashes when I upload a CSV file larger than 10 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "I cancelled my subscription in November but the payment still went through. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Part of my order is missing from the box that arrived today. Thanks.", "label": 1, "split": "train"}
+{"text": "Hey there, Can you unlock my account after too many login attempts? Any update would help.", "label": 2, "split": "train"}
+{"text": "Hello, I want to upgrade to express delivery for order H99356. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The web page shows a blank screen in Edge. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hello, I keep getting error E4172 when exporting a report. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Following up again: Can you change the shipping address for order D73762 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "Urgent: Can I schedule a new delivery window for tomorrow? Any update would help.", "label": 1, "split": "train"}
+{"text": "Please resend the shipment because the box arrived damaged. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The courier left my parcel at the wrong door yesterday. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: The courier left my parcel at the wrong door yesterday. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hey there, Sync fails with error E3126 on my Android phone. Any update would help.", "label": 3, "split": "train"}
+{"text": "I need to update my phone number for account recovery. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hi support team, Uploads hang at 90 percent and then fail. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, Sync fails with error E2329 on my Android phone. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hey there, Payment failed but the money still left my bank account. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hello, Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hello, Order H83535 is late and I need it by Wednesday. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Hi support team, My invoice for Starter plan shows $342.98, but I only authorized $150.92. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "The app crashes when I upload a CSV file larger than 10 MB. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hi support team, The web page shows a blank screen in Safari. Can you look into this?", "label": 3, "split": "train"}
+{"text": "The courier left my parcel at the wrong door yesterday. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hello, Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Good morning, I was charged twice for order H45851 and need a refund of $116.97. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order A50539 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order B93335. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Urgent: I cannot log in to my account after changing my password. Thanks.", "label": 2, "split": "train"}
+{"text": "Hi support team, I cancelled my subscription in September but the payment still went through. Please help.", "label": 0, "split": "train"}
+{"text": "Urgent: My invoice for Pro plan shows $364.38, but I only authorized $240.03. Please respond today.", "label": 0, "split": "train"}
+{"text": "Following up again: I need a refund because the discount code was not applied to F68188. Please respond today.", "label": 0, "split": "train"}
+{"text": "Urgent: The latest version freezes after I open the dashboard. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "I need help. I was charged twice for order F77411 and need a refund of $420.65.", "label": 0, "split": "train"}
+{"text": "Hey there, Stop my recurring payment and cancel the premium add-on plan.", "label": 0, "split": "train"}
+{"text": "Urgent: Where is my package? Tracking for order B70323 has not updated in 11 days.", "label": 1, "split": "train"}
+{"text": "My delivery was marked as delivered but nothing arrived at my address. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Following up again: Stop my recurring payment and cancel the Pro plan plan. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "I need help. My invoice for premium add-on shows $141.28, but I only authorized $139.95. Please help.", "label": 0, "split": "train"}
+{"text": "Good morning, Where is my package? Tracking for order E22752 has not updated in 3 days. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Urgent: Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Good morning, I cannot log in to my account after changing my password. Any update would help.", "label": 2, "split": "train"}
+{"text": "I was charged twice for order C18600 and need a refund of $168.90. Any update would help.", "label": 0, "split": "train"}
+{"text": "Following up again: My delivery was marked as delivered but nothing arrived at my address. Thanks.", "label": 1, "split": "train"}
+{"text": "Hi support team, Please update my billing address and resend the receipt for B54313. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hey there, The web page shows a blank screen in Edge. Please respond today.", "label": 3, "split": "train"}
+{"text": "I need help. Uploads hang at 90 percent and then fail. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hello, Can I schedule a new delivery window for Friday? Thanks.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The latest version freezes after I open the dashboard. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. How do I change the email address linked to my profile?", "label": 2, "split": "train"}
+{"text": "Thanks for your help. My invoice for Starter plan shows $94.27, but I only authorized $215.24. Thanks.", "label": 0, "split": "train"}
+{"text": "Hello, I keep getting error E5891 when exporting a report. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hi support team, I cannot log in to my account after changing my password. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Following up again: Where is my package? Tracking for order A42847 has not updated in 9 days. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Urgent: Order F17279 is late and I need it by Friday. Please help.", "label": 1, "split": "train"}
+{"text": "Data is not refreshing after I save a record.", "label": 3, "split": "train"}
+{"text": "Hey there, I need to update my phone number for account recovery. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hey there, I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Hello, Please update my billing address and resend the receipt for E71780. Please help.", "label": 0, "split": "train"}
+{"text": "Good morning, I cancelled my subscription in June but the payment still went through. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hi support team, The app crashes when I upload a CSV file larger than 25 MB. Please help.", "label": 3, "split": "train"}
+{"text": "My invoice for team account shows $241.16, but I only authorized $140.53. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hi support team, Uploads hang at 90 percent and then fail. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "I need help. Data is not refreshing after I save a record. Can you look into this?", "label": 3, "split": "train"}
+{"text": "I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "train"}
+{"text": "Urgent: My invoice for Starter plan shows $228.40, but I only authorized $211.17. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hi support team, Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Part of my order is missing from the box that arrived today. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hi support team, I need to update my phone number for account recovery. Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. Uploads hang at 90 percent and then fail. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "I need to update my phone number for account recovery. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Following up again: Can I schedule a new delivery window for tomorrow? Any update would help.", "label": 1, "split": "train"}
+{"text": "Urgent: Data is not refreshing after I save a record. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. Please delete my old profile and merge it with this account. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "The courier left my parcel at the wrong door yesterday. Please help.", "label": 1, "split": "train"}
+{"text": "Order C20956 is late and I need it by tomorrow. Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, Tracking says in transit but the courier cannot find my parcel. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Urgent: I cannot log in to my account after changing my password. Please respond today.", "label": 2, "split": "train"}
+{"text": "I cannot log in to my account after changing my password.", "label": 2, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "I need help. My delivery was marked as delivered but nothing arrived at my address. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hi support team, Can you change the shipping address for order G95835 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "Urgent: I want to upgrade to express delivery for order H33461. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hey there, Can I schedule a new delivery window for Wednesday?", "label": 1, "split": "train"}
+{"text": "I need help. Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Push notifications stopped working after the update.", "label": 3, "split": "train"}
+{"text": "Hey there, The app crashes when I upload a PDF file larger than 25 MB.", "label": 3, "split": "train"}
+{"text": "Urgent: Please delete my old profile and merge it with this account. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month? Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: The web page shows a blank screen in Safari. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I keep getting error E5227 when exporting a report.", "label": 3, "split": "train"}
+{"text": "I need help. I want to upgrade to express delivery for order E59171. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "The web page shows a blank screen in Chrome. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hey there, Please update my billing address and resend the receipt for D92674. Please help.", "label": 0, "split": "train"}
+{"text": "I need help. I want to upgrade to express delivery for order E57263. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hey there, Please resend the verification email to my new address. Please help.", "label": 2, "split": "train"}
+{"text": "Urgent: Stop my recurring payment and cancel the team account plan. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: I cannot connect to the API from the mobile app. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "I need help. How do I change the email address linked to my profile? Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hello, I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I cancelled my subscription in January but the payment still went through. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Good morning, The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "Urgent: Why did the price of team account increase on my latest invoice? Can you look into this?", "label": 0, "split": "train"}
+{"text": "I need help. Please delete my old profile and merge it with this account. Please help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. My invoice for Pro plan shows $172.08, but I only authorized $85.05. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, Can you change the shipping address for order B36462 before dispatch? I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Urgent: I want to upgrade to express delivery for order C36772. Thanks.", "label": 1, "split": "train"}
+{"text": "Hey there, The integration returns a timeout error every few minutes. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hello, The app crashes when I upload a XLSX file larger than 100 MB. Please respond today.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I keep getting error E9669 when exporting a report.", "label": 3, "split": "train"}
+{"text": "Good morning, Sync fails with error E8253 on my MacBook. Thanks.", "label": 3, "split": "train"}
+{"text": "Hi support team, I am locked out because two-factor authentication is not working.", "label": 2, "split": "train"}
+{"text": "I need help. Stop my recurring payment and cancel the team account plan. Any update would help.", "label": 0, "split": "train"}
+{"text": "Following up again: Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "train"}
+{"text": "Following up again: Please delete my old profile and merge it with this account.", "label": 2, "split": "train"}
+{"text": "Hello, Order D73470 is late and I need it by tomorrow. Please help.", "label": 1, "split": "train"}
+{"text": "I need help. I was charged twice for order G10221 and need a refund of $275.68. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Where is my package? Tracking for order A22693 has not updated in 10 days. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Following up again: The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hello, The latest version freezes after I open the dashboard.", "label": 3, "split": "train"}
+{"text": "Hi support team, Where is my package? Tracking for order F36013 has not updated in 8 days. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hey there, Please update my billing address and resend the receipt for B55890. Can you look into this?", "label": 0, "split": "train"}
+{"text": "The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I am locked out because two-factor authentication is not working. Any update would help.", "label": 2, "split": "train"}
+{"text": "Good morning, Can you change the shipping address for order H94030 before dispatch? I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Good morning, I want to upgrade to express delivery for order D46231. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hey there, I want to upgrade to express delivery for order F32245. Any update would help.", "label": 1, "split": "train"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. I need to update my phone number for account recovery. Thanks.", "label": 2, "split": "train"}
+{"text": "I need help. I cancelled my subscription in November but the payment still went through.", "label": 0, "split": "train"}
+{"text": "Hello, Why did the price of premium add-on increase on my latest invoice? Please help.", "label": 0, "split": "train"}
+{"text": "Hello, The courier left my parcel at the wrong door yesterday. Any update would help.", "label": 1, "split": "train"}
+{"text": "Following up again: Please email a VAT invoice for order C42768 to my billing contact. Please help.", "label": 0, "split": "train"}
+{"text": "Hey there, My invoice for annual subscription shows $253.41, but I only authorized $72.00. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "I need help. Part of my order is missing from the box that arrived today. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Following up again: Uploads hang at 90 percent and then fail.", "label": 3, "split": "train"}
+{"text": "Good morning, Someone accessed my account without permission.", "label": 2, "split": "train"}
+{"text": "Good morning, Please delete my old profile and merge it with this account. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Following up again: I keep getting error E2931 when exporting a report. Please respond today.", "label": 3, "split": "train"}
+{"text": "Urgent: Data is not refreshing after I save a record. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hi support team, My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hello, Can you unlock my account after too many login attempts? Any update would help.", "label": 2, "split": "train"}
+{"text": "I need help. Please resend the verification email to my new address. Please help.", "label": 2, "split": "train"}
+{"text": "Urgent: Please email a VAT invoice for order F55121 to my billing contact. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hello, Payment failed but the money still left my bank account. Please help.", "label": 0, "split": "train"}
+{"text": "Urgent: Push notifications stopped working after the update. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? Please respond today.", "label": 2, "split": "train"}
+{"text": "Hi support team, I want to upgrade to express delivery for order D44815. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Following up again: The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hi support team, My account was signed out on every device and I cannot reset the password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. I want to upgrade to express delivery for order F54541. Please respond today.", "label": 1, "split": "train"}
+{"text": "I need help. The latest version freezes after I open the dashboard. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hello, Tracking says in transit but the courier cannot find my parcel.", "label": 1, "split": "train"}
+{"text": "I need help. Push notifications stopped working after the update. Please respond today.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "train"}
+{"text": "Hi support team, Can you change the shipping address for order E21747 before dispatch? I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hey there, I need to update my phone number for account recovery. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Following up again: I cannot log in to my account after changing my password. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard. Please help.", "label": 3, "split": "train"}
+{"text": "Hi support team, Tracking says in transit but the courier cannot find my parcel. Thanks.", "label": 1, "split": "train"}
+{"text": "Following up again: Can you unlock my account after too many login attempts? Please help.", "label": 2, "split": "train"}
+{"text": "Uploads hang at 90 percent and then fail. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I need to update my phone number for account recovery. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I need a refund because the discount code was not applied to B64325.", "label": 0, "split": "train"}
+{"text": "Hello, Why did the price of Starter plan increase on my latest invoice?", "label": 0, "split": "train"}
+{"text": "Thanks for your help. My delivery was marked as delivered but nothing arrived at my address. Any update would help.", "label": 1, "split": "train"}
+{"text": "Urgent: Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Firefox. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, My delivery was marked as delivered but nothing arrived at my address. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hi support team, I keep getting error E7313 when exporting a report. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, I need a refund because the discount code was not applied to E86751. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hey there, I was charged twice for order E65164 and need a refund of $347.12. Thanks.", "label": 0, "split": "train"}
+{"text": "Hi support team, Where is my package? Tracking for order E50234 has not updated in 8 days. Please help.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Can you change the shipping address for order B35055 before dispatch? Please respond today.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Push notifications stopped working after the update. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Following up again: Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "Good morning, Please resend the verification email to my new address. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Following up again: Someone accessed my account without permission. Thanks.", "label": 2, "split": "train"}
+{"text": "Good morning, Can you explain the extra fee on my card statement this month? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Following up again: Can you change the shipping address for order C12367 before dispatch? I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Good morning, Can you explain the extra fee on my card statement this month? Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: I cannot log in to my account after changing my password. Thanks.", "label": 2, "split": "train"}
+{"text": "I need help. The integration returns a timeout error every few minutes. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hey there, Can you change the shipping address for order A35008 before dispatch? Any update would help.", "label": 1, "split": "train"}
+{"text": "Urgent: Part of my order is missing from the box that arrived today. Can you look into this?", "label": 1, "split": "train"}
+{"text": "I need help. The app crashes when I upload a XLSX file larger than 25 MB. Please respond today.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel.", "label": 1, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hi support team, I was charged twice for order E70686 and need a refund of $353.92.", "label": 0, "split": "train"}
+{"text": "Urgent: The app crashes when I upload a ZIP file larger than 10 MB.", "label": 3, "split": "train"}
+{"text": "Hello, I was charged twice for order G58929 and need a refund of $138.95. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Tracking says in transit but the courier cannot find my parcel. Please help.", "label": 1, "split": "train"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? Please help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Where is my package? Tracking for order A51232 has not updated in 10 days. Please respond today.", "label": 1, "split": "train"}
+{"text": "Good morning, Can I schedule a new delivery window for Monday?", "label": 1, "split": "train"}
+{"text": "Hi support team, I keep getting error E6180 when exporting a report. Any update would help.", "label": 3, "split": "train"}
+{"text": "Good morning, The latest version freezes after I open the dashboard. Please help.", "label": 3, "split": "train"}
+{"text": "Good morning, My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Following up again: The courier left my parcel at the wrong door yesterday. Please help.", "label": 1, "split": "train"}
+{"text": "Hello, Why did the price of Pro plan increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, Can you change the shipping address for order G47940 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The integration returns a timeout error every few minutes. Thanks.", "label": 3, "split": "train"}
+{"text": "Hi support team, Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Please email a VAT invoice for order G57895 to my billing contact. Please respond today.", "label": 0, "split": "train"}
+{"text": "I need help. Why did the price of premium add-on increase on my latest invoice? Thanks.", "label": 0, "split": "train"}
+{"text": "Hi support team, I need to update my phone number for account recovery. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hi support team, Stop my recurring payment and cancel the premium add-on plan. Any update would help.", "label": 0, "split": "train"}
+{"text": "Following up again: I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "The app crashes when I upload a CSV file larger than 250 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Urgent: The app crashes when I upload a PDF file larger than 10 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hi support team, My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "I cannot log in to my account after changing my password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Please email a VAT invoice for order C49378 to my billing contact. Please respond today.", "label": 0, "split": "train"}
+{"text": "Following up again: Please delete my old profile and merge it with this account. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Following up again: My invoice for Pro plan shows $19.40, but I only authorized $75.13.", "label": 0, "split": "train"}
+{"text": "I need help. My delivery was marked as delivered but nothing arrived at my address. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Hey there, Where is my package? Tracking for order D53746 has not updated in 5 days. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Sync fails with error E4495 on my MacBook. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "I need help. My account was signed out on every device and I cannot reset the password.", "label": 2, "split": "train"}
+{"text": "I need help. Data is not refreshing after I save a record. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hello, Where is my package? Tracking for order F34400 has not updated in 5 days. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hey there, I cannot log in to my account after changing my password. Thanks.", "label": 2, "split": "train"}
+{"text": "Hi support team, Tracking says in transit but the courier cannot find my parcel. Please help.", "label": 1, "split": "train"}
+{"text": "I need help. My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hello, The latest version freezes after I open the dashboard.", "label": 3, "split": "train"}
+{"text": "I need help. Please resend the shipment because the box arrived damaged. Any update would help.", "label": 1, "split": "train"}
+{"text": "Urgent: The courier left my parcel at the wrong door yesterday. Please help.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Where is my package? Tracking for order D21662 has not updated in 8 days. Please help.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Sync fails with error E2158 on my iPhone.", "label": 3, "split": "train"}
+{"text": "Hi support team, The security code never arrives when I try to sign in. Thanks.", "label": 2, "split": "train"}
+{"text": "I need help. The courier left my parcel at the wrong door yesterday. Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, My invoice for team account shows $448.68, but I only authorized $106.40. Thanks.", "label": 0, "split": "train"}
+{"text": "Can you unlock my account after too many login attempts? Please help.", "label": 2, "split": "train"}
+{"text": "Good morning, The integration returns a timeout error every few minutes. Thanks.", "label": 3, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order A57916. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Following up again: My invoice for team account shows $449.86, but I only authorized $194.86. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, How do I change the email address linked to my profile? Please respond today.", "label": 2, "split": "train"}
+{"text": "Good morning, The integration returns a timeout error every few minutes. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Good morning, The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Push notifications stopped working after the update. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "I need help. Order F94358 is late and I need it by Monday.", "label": 1, "split": "train"}
+{"text": "Please email a VAT invoice for order D82561 to my billing contact. Please help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Sync fails with error E1100 on my tablet. Any update would help.", "label": 3, "split": "train"}
+{"text": "Following up again: Stop my recurring payment and cancel the Pro plan plan. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hello, Please delete my old profile and merge it with this account. Please help.", "label": 2, "split": "train"}
+{"text": "Following up again: My account was signed out on every device and I cannot reset the password. Please respond today.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Can you change the shipping address for order B84545 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "Following up again: I need a refund because the discount code was not applied to F10800. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Data is not refreshing after I save a record. Thanks.", "label": 3, "split": "train"}
+{"text": "I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Urgent: How do I change the email address linked to my profile? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Following up again: Data is not refreshing after I save a record.", "label": 3, "split": "train"}
+{"text": "Urgent: Can I schedule a new delivery window for Friday? Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hi support team, I need to update my phone number for account recovery. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hi support team, The web page shows a blank screen in Safari. Thanks.", "label": 3, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Following up again: Please update my billing address and resend the receipt for F12068. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hey there, I cancelled my subscription in November but the payment still went through. Thanks.", "label": 0, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Chrome. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. Sync fails with error E6698 on my Android phone. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Good morning, I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Following up again: Tracking says in transit but the courier cannot find my parcel. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Urgent: How do I change the email address linked to my profile? Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Where is my package? Tracking for order D34596 has not updated in 8 days. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "train"}
+{"text": "Hello, Where is my package? Tracking for order H13517 has not updated in 5 days. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "The web page shows a blank screen in Firefox. Please help.", "label": 3, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hello, Uploads hang at 90 percent and then fail.", "label": 3, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in.", "label": 2, "split": "train"}
+{"text": "Good morning, Can I schedule a new delivery window for Friday? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Following up again: My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: My invoice for Starter plan shows $392.69, but I only authorized $22.44. Please help.", "label": 0, "split": "train"}
+{"text": "The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. I cannot connect to the API from the mobile app. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, I cannot log in to my account after changing my password.", "label": 2, "split": "train"}
+{"text": "Hello, I cancelled my subscription in January but the payment still went through. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hi support team, Please update my billing address and resend the receipt for C52217. Please respond today.", "label": 0, "split": "train"}
+{"text": "Following up again: I cancelled my subscription in September but the payment still went through. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, Can you explain the extra fee on my card statement this month? Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hey there, The courier left my parcel at the wrong door yesterday. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "train"}
+{"text": "Hello, I cannot log in to my account after changing my password. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order A21941. Please respond today.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Push notifications stopped working after the update. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Can you change the shipping address for order B48420 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hi support team, The security code never arrives when I try to sign in. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. I need to update my phone number for account recovery.", "label": 2, "split": "train"}
+{"text": "Hi support team, The integration returns a timeout error every few minutes. Any update would help.", "label": 3, "split": "train"}
+{"text": "Urgent: I keep getting error E9883 when exporting a report. Please help.", "label": 3, "split": "train"}
+{"text": "Urgent: Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "I cannot log in to my account after changing my password. Any update would help.", "label": 2, "split": "train"}
+{"text": "Good morning, The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Following up again: I cancelled my subscription in June but the payment still went through. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. The app crashes when I upload a ZIP file larger than 50 MB. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "I need help. I am locked out because two-factor authentication is not working. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Firefox. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Sync fails with error E6884 on my Windows laptop. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Following up again: Can you unlock my account after too many login attempts? Any update would help.", "label": 2, "split": "train"}
+{"text": "I need help. Can you change the shipping address for order C49158 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "I need help. The courier left my parcel at the wrong door yesterday.", "label": 1, "split": "train"}
+{"text": "Hi support team, Please resend the shipment because the box arrived damaged. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard. Please respond today.", "label": 3, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "train"}
+{"text": "I need help. Part of my order is missing from the box that arrived today.", "label": 1, "split": "train"}
+{"text": "Following up again: My invoice for annual subscription shows $59.55, but I only authorized $68.09. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Good morning, I cannot connect to the API from the mobile app. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, My account was signed out on every device and I cannot reset the password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hi support team, Uploads hang at 90 percent and then fail. Thanks.", "label": 3, "split": "train"}
+{"text": "Hello, I am locked out because two-factor authentication is not working. Please help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hello, Please update my billing address and resend the receipt for D50562. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: Tracking says in transit but the courier cannot find my parcel. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "I need help. Why did the price of premium add-on increase on my latest invoice? Please help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Please delete my old profile and merge it with this account. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, How do I change the email address linked to my profile? Thanks.", "label": 2, "split": "train"}
+{"text": "Hey there, My account was signed out on every device and I cannot reset the password. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order B47498 to my billing contact. Please respond today.", "label": 0, "split": "train"}
+{"text": "Please delete my old profile and merge it with this account.", "label": 2, "split": "train"}
+{"text": "Hi support team, I cancelled my subscription in June but the payment still went through. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "I need help. Uploads hang at 90 percent and then fail. Please respond today.", "label": 3, "split": "train"}
+{"text": "I need help. My invoice for premium add-on shows $58.45, but I only authorized $225.44. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hello, The security code never arrives when I try to sign in. Thanks.", "label": 2, "split": "train"}
+{"text": "Hi support team, Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Following up again: Tracking says in transit but the courier cannot find my parcel. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hello, I cannot connect to the API from the mobile app. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hey there, I need to update my phone number for account recovery. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hi support team, Order H36476 is late and I need it by this weekend. Please respond today.", "label": 1, "split": "train"}
+{"text": "Good morning, I cancelled my subscription in November but the payment still went through. Please help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Can I schedule a new delivery window for Wednesday? Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, Uploads hang at 90 percent and then fail. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hey there, How do I change the email address linked to my profile? Please help.", "label": 2, "split": "train"}
+{"text": "Following up again: I need a refund because the discount code was not applied to C76954. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Following up again: I need a refund because the discount code was not applied to G63143. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hi support team, I keep getting error E2857 when exporting a report. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hey there, The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Where is my package? Tracking for order D29480 has not updated in 4 days. Any update would help.", "label": 1, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "train"}
+{"text": "Hi support team, Order C13819 is late and I need it by tomorrow. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hi support team, Uploads hang at 90 percent and then fail. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Urgent: Please delete my old profile and merge it with this account.", "label": 2, "split": "train"}
+{"text": "Urgent: Can I schedule a new delivery window for this weekend? Please help.", "label": 1, "split": "train"}
+{"text": "The latest version freezes after I open the dashboard. Thanks.", "label": 3, "split": "train"}
+{"text": "Hey there, Stop my recurring payment and cancel the premium add-on plan. Thanks.", "label": 0, "split": "train"}
+{"text": "Hi support team, I cannot log in to my account after changing my password. Thanks.", "label": 2, "split": "train"}
+{"text": "Urgent: Why did the price of Starter plan increase on my latest invoice? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hi support team, Please delete my old profile and merge it with this account. Please respond today.", "label": 2, "split": "train"}
+{"text": "Urgent: My delivery was marked as delivered but nothing arrived at my address. Any update would help.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Can I schedule a new delivery window for Wednesday?", "label": 1, "split": "train"}
+{"text": "Urgent: My invoice for premium add-on shows $186.90, but I only authorized $25.70. Please help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Please update my billing address and resend the receipt for G54359. Thanks.", "label": 0, "split": "train"}
+{"text": "Good morning, I cannot connect to the API from the mobile app. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, How do I change the email address linked to my profile?", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Part of my order is missing from the box that arrived today. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "I need help. Order C45446 is late and I need it by Monday. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hey there, Please delete my old profile and merge it with this account.", "label": 2, "split": "train"}
+{"text": "Hi support team, The latest version freezes after I open the dashboard. Any update would help.", "label": 3, "split": "train"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? Please help.", "label": 2, "split": "train"}
+{"text": "I need help. Stop my recurring payment and cancel the premium add-on plan. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, I cannot log in to my account after changing my password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hi support team, Can I schedule a new delivery window for tomorrow? Any update would help.", "label": 1, "split": "train"}
+{"text": "Hello, Order G78235 is late and I need it by Friday.", "label": 1, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order F85674 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hi support team, Uploads hang at 90 percent and then fail. Thanks.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Urgent: I need to update my phone number for account recovery. Can you look into this?", "label": 2, "split": "train"}
+{"text": "The web page shows a blank screen in Chrome. Any update would help.", "label": 3, "split": "train"}
+{"text": "I need help. I need to update my phone number for account recovery.", "label": 2, "split": "train"}
+{"text": "Following up again: I need a refund because the discount code was not applied to B77720. Please help.", "label": 0, "split": "train"}
+{"text": "Urgent: Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "Hi support team, Tracking says in transit but the courier cannot find my parcel.", "label": 1, "split": "train"}
+{"text": "Hey there, Where is my package? Tracking for order C15359 has not updated in 6 days. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hello, My invoice for Pro plan shows $28.38, but I only authorized $135.14. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, I keep getting error E7715 when exporting a report. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Someone accessed my account without permission.", "label": 2, "split": "train"}
+{"text": "Following up again: Stop my recurring payment and cancel the team account plan. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hi support team, Where is my package? Tracking for order G43493 has not updated in 5 days. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hello, The latest version freezes after I open the dashboard. Please help.", "label": 3, "split": "train"}
+{"text": "Good morning, I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hey there, My delivery was marked as delivered but nothing arrived at my address. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Urgent: The web page shows a blank screen in Edge.", "label": 3, "split": "train"}
+{"text": "Hello, Where is my package? Tracking for order F57298 has not updated in 4 days. Thanks.", "label": 1, "split": "train"}
+{"text": "Following up again: Data is not refreshing after I save a record. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hello, Tracking says in transit but the courier cannot find my parcel. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Order H23344 is late and I need it by this weekend. Any update would help.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. I am locked out because two-factor authentication is not working. Please help.", "label": 2, "split": "train"}
+{"text": "I need help. The courier left my parcel at the wrong door yesterday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "I need to update my phone number for account recovery. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hi support team, I cannot connect to the API from the mobile app.", "label": 3, "split": "train"}
+{"text": "I need help. I cancelled my subscription in January but the payment still went through. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month? Can you look into this?", "label": 0, "split": "train"}
+{"text": "I need help. I cancelled my subscription in June but the payment still went through. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Firefox. Thanks.", "label": 3, "split": "train"}
+{"text": "Following up again: Please resend the shipment because the box arrived damaged. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Good morning, I need a refund because the discount code was not applied to F69343. Thanks.", "label": 0, "split": "train"}
+{"text": "Hello, I want to upgrade to express delivery for order G64502. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "I need help. The latest version freezes after I open the dashboard. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hey there, My account was signed out on every device and I cannot reset the password.", "label": 2, "split": "train"}
+{"text": "Following up again: Please email a VAT invoice for order A44223 to my billing contact. Please respond today.", "label": 0, "split": "train"}
+{"text": "Urgent: I keep getting error E5566 when exporting a report. Please help.", "label": 3, "split": "train"}
+{"text": "Urgent: Please resend the verification email to my new address. Please help.", "label": 2, "split": "train"}
+{"text": "I need help. I need to update my phone number for account recovery. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I need help. Please resend the verification email to my new address. Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "train"}
+{"text": "Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Hey there, Data is not refreshing after I save a record. Thanks.", "label": 3, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order E71524 to my billing contact. Please help.", "label": 0, "split": "train"}
+{"text": "Hey there, I am locked out because two-factor authentication is not working. Please help.", "label": 2, "split": "train"}
+{"text": "Hello, Stop my recurring payment and cancel the Pro plan plan. Thanks.", "label": 0, "split": "train"}
+{"text": "Hello, Push notifications stopped working after the update. Please respond today.", "label": 3, "split": "train"}
+{"text": "I need help. I need a refund because the discount code was not applied to H30290. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: Can you unlock my account after too many login attempts? Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, How do I change the email address linked to my profile? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Please email a VAT invoice for order B45112 to my billing contact. Any update would help.", "label": 0, "split": "train"}
+{"text": "Urgent: Payment failed but the money still left my bank account. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, The courier left my parcel at the wrong door yesterday. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "I need help. Please email a VAT invoice for order D72835 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Uploads hang at 90 percent and then fail. Please respond today.", "label": 3, "split": "train"}
+{"text": "Good morning, The courier left my parcel at the wrong door yesterday. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. Any update would help.", "label": 2, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. I want to upgrade to express delivery for order B15921. Any update would help.", "label": 1, "split": "train"}
+{"text": "Hey there, My account was signed out on every device and I cannot reset the password.", "label": 2, "split": "train"}
+{"text": "Hi support team, I cancelled my subscription in January but the payment still went through. Please help.", "label": 0, "split": "train"}
+{"text": "Good morning, Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "train"}
+{"text": "Urgent: I cancelled my subscription in January but the payment still went through. Any update would help.", "label": 0, "split": "train"}
+{"text": "Following up again: Someone accessed my account without permission.", "label": 2, "split": "train"}
+{"text": "Hello, Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hello, My account was signed out on every device and I cannot reset the password. Please help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I need help. Can I schedule a new delivery window for this weekend? Please help.", "label": 1, "split": "train"}
+{"text": "Following up again: The courier left my parcel at the wrong door yesterday. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Good morning, I want to upgrade to express delivery for order H94029. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Following up again: I cancelled my subscription in January but the payment still went through. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Part of my order is missing from the box that arrived today. Please respond today.", "label": 1, "split": "train"}
+{"text": "I need help. Please resend the shipment because the box arrived damaged. Please respond today.", "label": 1, "split": "train"}
+{"text": "I need help. I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Following up again: I need to update my phone number for account recovery. Thanks.", "label": 2, "split": "train"}
+{"text": "The integration returns a timeout error every few minutes. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Urgent: I want to upgrade to express delivery for order H24744.", "label": 1, "split": "train"}
+{"text": "Hello, The security code never arrives when I try to sign in.", "label": 2, "split": "train"}
+{"text": "I need help. Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Order B54249 is late and I need it by tomorrow. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hello, I was charged twice for order G67438 and need a refund of $384.53. Any update would help.", "label": 0, "split": "train"}
+{"text": "Good morning, Can you change the shipping address for order B32764 before dispatch? Please help.", "label": 1, "split": "train"}
+{"text": "I need help. I need a refund because the discount code was not applied to H45509. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Urgent: I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hi support team, I keep getting error E5279 when exporting a report. Thanks.", "label": 3, "split": "train"}
+{"text": "Hello, Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "train"}
+{"text": "Hi support team, Can you change the shipping address for order A39401 before dispatch? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Urgent: Why did the price of Pro plan increase on my latest invoice? Please respond today.", "label": 0, "split": "train"}
+{"text": "Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Good morning, Can you change the shipping address for order H65296 before dispatch?", "label": 1, "split": "train"}
+{"text": "Good morning, Can I schedule a new delivery window for Wednesday? Can you look into this?", "label": 1, "split": "train"}
+{"text": "I need help. Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "train"}
+{"text": "Urgent: Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hi support team, How do I change the email address linked to my profile?", "label": 2, "split": "train"}
+{"text": "Hey there, Sync fails with error E3370 on my Android phone. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. My invoice for premium add-on shows $190.70, but I only authorized $32.76. Please help.", "label": 0, "split": "train"}
+{"text": "I need help. Where is my package? Tracking for order E57338 has not updated in 10 days. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hi support team, I cancelled my subscription in January but the payment still went through. Please respond today.", "label": 0, "split": "train"}
+{"text": "I need help. I cannot connect to the API from the mobile app.", "label": 3, "split": "train"}
+{"text": "I need help. Sync fails with error E9631 on my iPhone. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Can I schedule a new delivery window for tomorrow? I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hey there, The web page shows a blank screen in Safari. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, The latest version freezes after I open the dashboard. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hey there, I am locked out because two-factor authentication is not working. Please respond today.", "label": 2, "split": "train"}
+{"text": "I need help. Where is my package? Tracking for order F30014 has not updated in 14 days. Please respond today.", "label": 1, "split": "train"}
+{"text": "Following up again: I am locked out because two-factor authentication is not working. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hello, Sync fails with error E4379 on my Android phone. Please help.", "label": 3, "split": "train"}
+{"text": "Good morning, My account was signed out on every device and I cannot reset the password.", "label": 2, "split": "train"}
+{"text": "Urgent: Uploads hang at 90 percent and then fail. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hey there, Why did the price of team account increase on my latest invoice? Please respond today.", "label": 0, "split": "train"}
+{"text": "Urgent: Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Firefox. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hello, The app crashes when I upload a CSV file larger than 10 MB. Please respond today.", "label": 3, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order C11669. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Why did the price of premium add-on increase on my latest invoice? Please respond today.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "I need help. My account was signed out on every device and I cannot reset the password. Thanks.", "label": 2, "split": "train"}
+{"text": "Stop my recurring payment and cancel the Pro plan plan. Please help.", "label": 0, "split": "train"}
+{"text": "Urgent: I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "I need help. I keep getting error E4973 when exporting a report. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "I am locked out because two-factor authentication is not working.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Sync fails with error E4547 on my iPhone. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Following up again: Stop my recurring payment and cancel the team account plan. Thanks.", "label": 0, "split": "train"}
+{"text": "Good morning, Why did the price of premium add-on increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Following up again: I keep getting error E2032 when exporting a report. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, Can you unlock my account after too many login attempts?", "label": 2, "split": "train"}
+{"text": "Following up again: I keep getting error E4461 when exporting a report. Please help.", "label": 3, "split": "train"}
+{"text": "Good morning, The web page shows a blank screen in Chrome.", "label": 3, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Urgent: Please delete my old profile and merge it with this account. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hello, Order H78852 is late and I need it by tomorrow. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Good morning, Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hi support team, I cannot log in to my account after changing my password. Please help.", "label": 2, "split": "train"}
+{"text": "Hey there, I keep getting error E5099 when exporting a report. Please respond today.", "label": 3, "split": "train"}
+{"text": "Stop my recurring payment and cancel the premium add-on plan. Thanks.", "label": 0, "split": "train"}
+{"text": "Following up again: Stop my recurring payment and cancel the annual subscription plan. Thanks.", "label": 0, "split": "train"}
+{"text": "Good morning, I want to upgrade to express delivery for order A25765.", "label": 1, "split": "train"}
+{"text": "Please resend the verification email to my new address. Thanks.", "label": 2, "split": "train"}
+{"text": "Hey there, I keep getting error E3176 when exporting a report. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hi support team, My invoice for premium add-on shows $212.70, but I only authorized $92.35. Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: The web page shows a blank screen in Edge. Please help.", "label": 3, "split": "train"}
+{"text": "Following up again: Please update my billing address and resend the receipt for B77441. Any update would help.", "label": 0, "split": "train"}
+{"text": "Good morning, Data is not refreshing after I save a record. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, Order E71204 is late and I need it by Friday. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hi support team, Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. The app crashes when I upload a ZIP file larger than 10 MB. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hey there, Please email a VAT invoice for order E21164 to my billing contact. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hello, I was charged twice for order D27133 and need a refund of $110.51. Thanks.", "label": 0, "split": "train"}
+{"text": "Hello, Part of my order is missing from the box that arrived today. Any update would help.", "label": 1, "split": "train"}
+{"text": "I need help. Please email a VAT invoice for order E99995 to my billing contact. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Why did the price of annual subscription increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Urgent: My delivery was marked as delivered but nothing arrived at my address. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hi support team, Why did the price of annual subscription increase on my latest invoice? Any update would help.", "label": 0, "split": "train"}
+{"text": "Urgent: Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Good morning, Stop my recurring payment and cancel the Starter plan plan. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hi support team, How do I change the email address linked to my profile? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Urgent: I keep getting error E4614 when exporting a report. Please help.", "label": 3, "split": "train"}
+{"text": "Urgent: Can you unlock my account after too many login attempts?", "label": 2, "split": "train"}
+{"text": "Hey there, I want to upgrade to express delivery for order D20890. Please help.", "label": 1, "split": "train"}
+{"text": "I need help. Please delete my old profile and merge it with this account. Please help.", "label": 2, "split": "train"}
+{"text": "Hey there, I need a refund because the discount code was not applied to D10358. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Following up again: The latest version freezes after I open the dashboard. Thanks.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I cannot connect to the API from the mobile app.", "label": 3, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order A91183 to my billing contact. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Hi support team, I want to upgrade to express delivery for order G13148. Any update would help.", "label": 1, "split": "train"}
+{"text": "The app crashes when I upload a XLSX file larger than 25 MB. Thanks.", "label": 3, "split": "train"}
+{"text": "Hey there, Data is not refreshing after I save a record. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Following up again: Data is not refreshing after I save a record.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Can you change the shipping address for order E91888 before dispatch? Please help.", "label": 1, "split": "train"}
+{"text": "Following up again: The app crashes when I upload a ZIP file larger than 10 MB.", "label": 3, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Chrome.", "label": 3, "split": "train"}
+{"text": "Urgent: Uploads hang at 90 percent and then fail.", "label": 3, "split": "train"}
+{"text": "Urgent: How do I change the email address linked to my profile? Thanks.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. The web page shows a blank screen in Chrome. Please respond today.", "label": 3, "split": "train"}
+{"text": "I need help. I cancelled my subscription in January but the payment still went through. Any update would help.", "label": 0, "split": "train"}
+{"text": "Urgent: The web page shows a blank screen in Safari. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hey there, Can you change the shipping address for order F81776 before dispatch? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The courier left my parcel at the wrong door yesterday. Please help.", "label": 1, "split": "train"}
+{"text": "Hi support team, I keep getting error E3516 when exporting a report. Please respond today.", "label": 3, "split": "train"}
+{"text": "Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Urgent: The courier left my parcel at the wrong door yesterday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Following up again: I need to update my phone number for account recovery. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Urgent: I cannot connect to the API from the mobile app.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Please update my billing address and resend the receipt for H53365. Can you look into this?", "label": 0, "split": "train"}
+{"text": "I need help. My delivery was marked as delivered but nothing arrived at my address.", "label": 1, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "I need help. The latest version freezes after I open the dashboard. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The app crashes when I upload a PDF file larger than 100 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Good morning, The web page shows a blank screen in Chrome. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Urgent: Push notifications stopped working after the update.", "label": 3, "split": "train"}
+{"text": "Hey there, Where is my package? Tracking for order D78107 has not updated in 9 days. Please help.", "label": 1, "split": "train"}
+{"text": "Hi support team, Data is not refreshing after I save a record. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hi support team, Please resend the shipment because the box arrived damaged. Thanks.", "label": 1, "split": "train"}
+{"text": "Hi support team, I want to upgrade to express delivery for order H60867.", "label": 1, "split": "train"}
+{"text": "Good morning, The app crashes when I upload a ZIP file larger than 25 MB. Please help.", "label": 3, "split": "train"}
+{"text": "Hi support team, Please email a VAT invoice for order A96363 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "I need help. Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Please resend the verification email to my new address. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hi support team, I need a refund because the discount code was not applied to H68580. Thanks.", "label": 0, "split": "train"}
+{"text": "Good morning, I cannot connect to the API from the mobile app. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, The latest version freezes after I open the dashboard. Please respond today.", "label": 3, "split": "train"}
+{"text": "Good morning, Tracking says in transit but the courier cannot find my parcel. Thanks.", "label": 1, "split": "train"}
+{"text": "Following up again: Please resend the verification email to my new address. Please respond today.", "label": 2, "split": "train"}
+{"text": "Data is not refreshing after I save a record.", "label": 3, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: Someone accessed my account without permission. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Good morning, Can you change the shipping address for order G90148 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Please resend the shipment because the box arrived damaged. Any update would help.", "label": 1, "split": "train"}
+{"text": "I need help. Tracking says in transit but the courier cannot find my parcel. Please help.", "label": 1, "split": "train"}
+{"text": "Can you change the shipping address for order B65888 before dispatch?", "label": 1, "split": "train"}
+{"text": "Hello, The web page shows a blank screen in Chrome. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Following up again: Can you explain the extra fee on my card statement this month? Any update would help.", "label": 0, "split": "train"}
+{"text": "Hello, Uploads hang at 90 percent and then fail. Please help.", "label": 3, "split": "train"}
+{"text": "Hello, I need a refund because the discount code was not applied to A40021. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Chrome. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Good morning, Order C29321 is late and I need it by this weekend. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hi support team, Can you change the shipping address for order E89355 before dispatch? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. My invoice for team account shows $331.99, but I only authorized $63.87.", "label": 0, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Good morning, Push notifications stopped working after the update. Any update would help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Why did the price of Pro plan increase on my latest invoice? Please help.", "label": 0, "split": "train"}
+{"text": "Hello, Part of my order is missing from the box that arrived today. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hey there, Can you change the shipping address for order H51017 before dispatch? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Hi support team, Sync fails with error E8564 on my tablet. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hello, Please resend the shipment because the box arrived damaged. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Good morning, I cannot log in to my account after changing my password.", "label": 2, "split": "train"}
+{"text": "I need help. Someone accessed my account without permission. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hey there, I want to upgrade to express delivery for order C79945. Any update would help.", "label": 1, "split": "train"}
+{"text": "Following up again: The integration returns a timeout error every few minutes. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Where is my package? Tracking for order H29082 has not updated in 7 days. Please help.", "label": 1, "split": "train"}
+{"text": "Urgent: The web page shows a blank screen in Chrome. Any update would help.", "label": 3, "split": "train"}
+{"text": "Urgent: Can you change the shipping address for order H34251 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "I keep getting error E6942 when exporting a report. Please help.", "label": 3, "split": "train"}
+{"text": "Urgent: Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "train"}
+{"text": "Following up again: Can you change the shipping address for order C59650 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The courier left my parcel at the wrong door yesterday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Following up again: Why did the price of team account increase on my latest invoice?", "label": 0, "split": "train"}
+{"text": "Following up again: I keep getting error E2336 when exporting a report. Any update would help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I want to upgrade to express delivery for order A30557. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The courier left my parcel at the wrong door yesterday. Please respond today.", "label": 1, "split": "train"}
+{"text": "The security code never arrives when I try to sign in.", "label": 2, "split": "train"}
+{"text": "Following up again: Can I schedule a new delivery window for tomorrow? Any update would help.", "label": 1, "split": "train"}
+{"text": "I need help. The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "train"}
+{"text": "I need help. I want to upgrade to express delivery for order A69616.", "label": 1, "split": "train"}
+{"text": "Hi support team, Sync fails with error E4696 on my tablet. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "I need help. My delivery was marked as delivered but nothing arrived at my address. Any update would help.", "label": 1, "split": "train"}
+{"text": "Following up again: I keep getting error E9869 when exporting a report.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Good morning, Data is not refreshing after I save a record. Please help.", "label": 3, "split": "train"}
+{"text": "Good morning, The app crashes when I upload a XLSX file larger than 100 MB. Please help.", "label": 3, "split": "train"}
+{"text": "Good morning, Please email a VAT invoice for order B15936 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Good morning, Tracking says in transit but the courier cannot find my parcel. Please help.", "label": 1, "split": "train"}
+{"text": "I need help. Can you change the shipping address for order C99694 before dispatch? Please respond today.", "label": 1, "split": "train"}
+{"text": "Following up again: Stop my recurring payment and cancel the Starter plan plan. Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Urgent: Please email a VAT invoice for order H41886 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Following up again: I was charged twice for order H32349 and need a refund of $277.80. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hi support team, Stop my recurring payment and cancel the team account plan. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hi support team, I need a refund because the discount code was not applied to D53371. Any update would help.", "label": 0, "split": "train"}
+{"text": "I need help. Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: Tracking says in transit but the courier cannot find my parcel. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hello, I want to upgrade to express delivery for order D86282. Thanks.", "label": 1, "split": "train"}
+{"text": "I need help. Sync fails with error E5342 on my tablet. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Following up again: Uploads hang at 90 percent and then fail. Please respond today.", "label": 3, "split": "train"}
+{"text": "Following up again: Please resend the shipment because the box arrived damaged. Any update would help.", "label": 1, "split": "train"}
+{"text": "Good morning, Tracking says in transit but the courier cannot find my parcel.", "label": 1, "split": "train"}
+{"text": "Following up again: Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "train"}
+{"text": "Order C80984 is late and I need it by this weekend. Any update would help.", "label": 1, "split": "train"}
+{"text": "Following up again: Uploads hang at 90 percent and then fail. Any update would help.", "label": 3, "split": "train"}
+{"text": "I need help. Someone accessed my account without permission. Thanks.", "label": 2, "split": "train"}
+{"text": "Urgent: I am locked out because two-factor authentication is not working. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hello, Payment failed but the money still left my bank account. Any update would help.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. My account was signed out on every device and I cannot reset the password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: Where is my package? Tracking for order G41340 has not updated in 12 days. Thanks.", "label": 1, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Edge. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hey there, Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Good morning, The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "train"}
+{"text": "How do I change the email address linked to my profile? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "I need help. The courier left my parcel at the wrong door yesterday. Can you look into this?", "label": 1, "split": "train"}
+{"text": "I need help. Can I schedule a new delivery window for this weekend? Please help.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month? Can you look into this?", "label": 0, "split": "train"}
+{"text": "Urgent: Please delete my old profile and merge it with this account. Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. Stop my recurring payment and cancel the Pro plan plan. Any update would help.", "label": 0, "split": "train"}
+{"text": "Hi support team, Someone accessed my account without permission. Please help.", "label": 2, "split": "train"}
+{"text": "I need help. Can you explain the extra fee on my card statement this month? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Tracking says in transit but the courier cannot find my parcel. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hello, I cannot connect to the API from the mobile app. Thanks.", "label": 3, "split": "train"}
+{"text": "Urgent: The app crashes when I upload a XLSX file larger than 100 MB. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order H29527. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Stop my recurring payment and cancel the Starter plan plan.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Safari.", "label": 3, "split": "train"}
+{"text": "I need help. Uploads hang at 90 percent and then fail. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Urgent: Please update my billing address and resend the receipt for A97528. Please help.", "label": 0, "split": "train"}
+{"text": "Hi support team, The app crashes when I upload a CSV file larger than 50 MB. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Urgent: The latest version freezes after I open the dashboard. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Hey there, I keep getting error E1874 when exporting a report. Please help.", "label": 3, "split": "train"}
+{"text": "I need help. The security code never arrives when I try to sign in. Thanks.", "label": 2, "split": "train"}
+{"text": "Following up again: Someone accessed my account without permission. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hi support team, I want to upgrade to express delivery for order F98251. Please help.", "label": 1, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order B60434. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. My account was signed out on every device and I cannot reset the password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: I cannot connect to the API from the mobile app. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, I am locked out because two-factor authentication is not working. Any update would help.", "label": 2, "split": "train"}
+{"text": "Hey there, My delivery was marked as delivered but nothing arrived at my address. Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, Can you explain the extra fee on my card statement this month? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hello, Can you change the shipping address for order C41182 before dispatch? I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Hi support team, How do I change the email address linked to my profile? Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. I keep getting error E3095 when exporting a report. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Following up again: Where is my package? Tracking for order A96798 has not updated in 10 days. Please respond today.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. I was charged twice for order G33496 and need a refund of $63.12. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hello, Why did the price of annual subscription increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, Part of my order is missing from the box that arrived today. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Can you change the shipping address for order D14514 before dispatch?", "label": 1, "split": "train"}
+{"text": "Urgent: Please delete my old profile and merge it with this account. Please help.", "label": 2, "split": "train"}
+{"text": "Hello, Where is my package? Tracking for order D71361 has not updated in 5 days. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. The security code never arrives when I try to sign in. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: Push notifications stopped working after the update. Thanks.", "label": 3, "split": "train"}
+{"text": "Good morning, I cancelled my subscription in January but the payment still went through. Please help.", "label": 0, "split": "train"}
+{"text": "Hey there, Can I schedule a new delivery window for tomorrow? This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Hey there, I need a refund because the discount code was not applied to C30644. Please help.", "label": 0, "split": "train"}
+{"text": "Hello, Please email a VAT invoice for order C84128 to my billing contact. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. I cancelled my subscription in November but the payment still went through. Thanks.", "label": 0, "split": "train"}
+{"text": "Urgent: I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "train"}
+{"text": "Urgent: Please resend the shipment because the box arrived damaged. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Hey there, My delivery was marked as delivered but nothing arrived at my address.", "label": 1, "split": "train"}
+{"text": "Hello, My invoice for premium add-on shows $332.03, but I only authorized $217.74. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "My invoice for premium add-on shows $100.32, but I only authorized $151.09. Please respond today.", "label": 0, "split": "train"}
+{"text": "Thanks for your help. Please resend the shipment because the box arrived damaged. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "train"}
+{"text": "Good morning, My account was signed out on every device and I cannot reset the password.", "label": 2, "split": "train"}
+{"text": "Hi support team, My account was signed out on every device and I cannot reset the password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Good morning, Payment failed but the money still left my bank account. Please help.", "label": 0, "split": "train"}
+{"text": "Hey there, Where is my package? Tracking for order F70925 has not updated in 12 days. Please respond today.", "label": 1, "split": "train"}
+{"text": "Urgent: My delivery was marked as delivered but nothing arrived at my address. Thanks.", "label": 1, "split": "train"}
+{"text": "Good morning, Why did the price of team account increase on my latest invoice? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hey there, I am locked out because two-factor authentication is not working. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Urgent: Data is not refreshing after I save a record. This is blocking my work.", "label": 3, "split": "train"}
+{"text": "Good morning, I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Good morning, I cannot log in to my account after changing my password. Any update would help.", "label": 2, "split": "train"}
+{"text": "Thanks for your help. Uploads hang at 90 percent and then fail.", "label": 3, "split": "train"}
+{"text": "I need help. The courier left my parcel at the wrong door yesterday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Please update my billing address and resend the receipt for H87831. Please respond today.", "label": 0, "split": "train"}
+{"text": "Following up again: Can I schedule a new delivery window for tomorrow? Please respond today.", "label": 1, "split": "train"}
+{"text": "The web page shows a blank screen in Edge. Any update would help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "Hi support team, Where is my package? Tracking for order D35929 has not updated in 10 days.", "label": 1, "split": "train"}
+{"text": "Good morning, Sync fails with error E1752 on my Windows laptop. Thanks.", "label": 3, "split": "train"}
+{"text": "Hello, I was charged twice for order D32391 and need a refund of $335.37. I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Hey there, Can you change the shipping address for order A17887 before dispatch? Thanks.", "label": 1, "split": "train"}
+{"text": "I need help. Sync fails with error E5577 on my Android phone. Any update would help.", "label": 3, "split": "train"}
+{"text": "I need help. How do I change the email address linked to my profile? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "My delivery was marked as delivered but nothing arrived at my address. Can you look into this?", "label": 1, "split": "train"}
+{"text": "Data is not refreshing after I save a record. Please respond today.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Order G23486 is late and I need it by tomorrow. Thanks.", "label": 1, "split": "train"}
+{"text": "Urgent: Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "train"}
+{"text": "My account was signed out on every device and I cannot reset the password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Following up again: Can you change the shipping address for order D20957 before dispatch? Please help.", "label": 1, "split": "train"}
+{"text": "Hello, Please delete my old profile and merge it with this account.", "label": 2, "split": "train"}
+{"text": "Following up again: I cannot log in to my account after changing my password. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Hey there, The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Please resend the verification email to my new address. Please help.", "label": 2, "split": "train"}
+{"text": "Good morning, My delivery was marked as delivered but nothing arrived at my address. Any update would help.", "label": 1, "split": "train"}
+{"text": "Stop my recurring payment and cancel the Pro plan plan. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Hi support team, Please update my billing address and resend the receipt for G86019. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Good morning, Order G45361 is late and I need it by Friday. I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Urgent: I am locked out because two-factor authentication is not working.", "label": 2, "split": "train"}
+{"text": "I need help. I need a refund because the discount code was not applied to D97841. This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Following up again: Someone accessed my account without permission.", "label": 2, "split": "train"}
+{"text": "Hello, Can you explain the extra fee on my card statement this month? Thanks.", "label": 0, "split": "train"}
+{"text": "I cannot log in to my account after changing my password. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Urgent: The latest version freezes after I open the dashboard. Any update would help.", "label": 3, "split": "train"}
+{"text": "Hey there, Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "train"}
+{"text": "Following up again: I want to upgrade to express delivery for order B95696. Please respond today.", "label": 1, "split": "train"}
+{"text": "Hi support team, I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "train"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. Please respond today.", "label": 2, "split": "train"}
+{"text": "I need help. I cannot connect to the API from the mobile app. Any update would help.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. I need to update my phone number for account recovery.", "label": 2, "split": "train"}
+{"text": "Hey there, Stop my recurring payment and cancel the annual subscription plan. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hi support team, Part of my order is missing from the box that arrived today. Thanks.", "label": 1, "split": "train"}
+{"text": "Following up again: The latest version freezes after I open the dashboard. Can you look into this?", "label": 3, "split": "train"}
+{"text": "I need help. Can you explain the extra fee on my card statement this month? Please help.", "label": 0, "split": "train"}
+{"text": "I need help. Please update my billing address and resend the receipt for H13445. Please respond today.", "label": 0, "split": "train"}
+{"text": "Good morning, Please delete my old profile and merge it with this account. Can you look into this?", "label": 2, "split": "train"}
+{"text": "I need help. Uploads hang at 90 percent and then fail. Can you look into this?", "label": 3, "split": "train"}
+{"text": "I need help. Can you explain the extra fee on my card statement this month?", "label": 0, "split": "train"}
+{"text": "Why did the price of Starter plan increase on my latest invoice? I need a quick fix.", "label": 0, "split": "train"}
+{"text": "Order F73269 is late and I need it by this weekend. This is blocking my work.", "label": 1, "split": "train"}
+{"text": "Good morning, Please email a VAT invoice for order C86368 to my billing contact. Please help.", "label": 0, "split": "train"}
+{"text": "Someone accessed my account without permission. I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Following up again: The web page shows a blank screen in Firefox. I need a quick fix.", "label": 3, "split": "train"}
+{"text": "Hello, I want to upgrade to express delivery for order F50838. Please help.", "label": 1, "split": "train"}
+{"text": "Hey there, I need to update my phone number for account recovery. Thanks.", "label": 2, "split": "train"}
+{"text": "Good morning, I need to update my phone number for account recovery. Please respond today.", "label": 2, "split": "train"}
+{"text": "Hi support team, Why did the price of Starter plan increase on my latest invoice? This is blocking my work.", "label": 0, "split": "train"}
+{"text": "Please resend the verification email to my new address. Any update would help.", "label": 2, "split": "train"}
+{"text": "Please resend the shipment because the box arrived damaged. Thanks.", "label": 1, "split": "train"}
+{"text": "Hello, Payment failed but the money still left my bank account. Any update would help.", "label": 0, "split": "train"}
+{"text": "Following up again: How do I change the email address linked to my profile? I need a quick fix.", "label": 2, "split": "train"}
+{"text": "Uploads hang at 90 percent and then fail. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, Can you change the shipping address for order G52495 before dispatch? Can you look into this?", "label": 1, "split": "train"}
+{"text": "Thanks for your help. I cancelled my subscription in November but the payment still went through. Thanks.", "label": 0, "split": "train"}
+{"text": "Following up again: The latest version freezes after I open the dashboard. Please help.", "label": 3, "split": "train"}
+{"text": "Stop my recurring payment and cancel the Starter plan plan. Please help.", "label": 0, "split": "train"}
+{"text": "Good morning, The app crashes when I upload a PDF file larger than 100 MB. Thanks.", "label": 3, "split": "train"}
+{"text": "Hey there, Can you unlock my account after too many login attempts? This is blocking my work.", "label": 2, "split": "train"}
+{"text": "Hello, Please delete my old profile and merge it with this account.", "label": 2, "split": "train"}
+{"text": "Urgent: I am locked out because two-factor authentication is not working.", "label": 2, "split": "train"}
+{"text": "My invoice for annual subscription shows $217.35, but I only authorized $17.88. Please respond today.", "label": 0, "split": "train"}
+{"text": "Hey there, The latest version freezes after I open the dashboard. Please respond today.", "label": 3, "split": "train"}
+{"text": "Urgent: The security code never arrives when I try to sign in. Can you look into this?", "label": 2, "split": "train"}
+{"text": "Hello, I need a refund because the discount code was not applied to G66603. Please respond today.", "label": 0, "split": "train"}
+{"text": "Please resend the shipment because the box arrived damaged. Thanks.", "label": 1, "split": "train"}
+{"text": "Hello, Can you change the shipping address for order C34856 before dispatch? I need a quick fix.", "label": 1, "split": "train"}
+{"text": "Thanks for your help. Data is not refreshing after I save a record. Thanks.", "label": 3, "split": "train"}
+{"text": "Hi support team, The app crashes when I upload a CSV file larger than 10 MB.", "label": 3, "split": "train"}
+{"text": "Hello, I keep getting error E1223 when exporting a report. Please respond today.", "label": 3, "split": "train"}
+{"text": "Thanks for your help. The web page shows a blank screen in Safari. Please respond today.", "label": 3, "split": "train"}
+{"text": "Hi support team, My invoice for premium add-on shows $377.79, but I only authorized $25.96. Can you look into this?", "label": 0, "split": "train"}
+{"text": "Good morning, Order C53231 is late and I need it by tomorrow. Any update would help.", "label": 1, "split": "train"}
+{"text": "Please resend the verification email to my new address. Thanks.", "label": 2, "split": "train"}
+{"text": "Urgent: I want to upgrade to express delivery for order H27499.", "label": 1, "split": "train"}
+{"text": "Hello, Can I schedule a new delivery window for Friday? Any update would help.", "label": 1, "split": "train"}
+{"text": "Good morning, My delivery was marked as delivered but nothing arrived at my address. Thanks.", "label": 1, "split": "train"}
+{"text": "Hello, The courier left my parcel at the wrong door yesterday. Thanks.", "label": 1, "split": "train"}
+{"text": "Hi support team, Please resend the shipment because the box arrived damaged. Please respond today.", "label": 1, "split": "train"}
+{"text": "I need help. Stop my recurring payment and cancel the team account plan.", "label": 0, "split": "test"}
+{"text": "The courier left my parcel at the wrong door yesterday. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Urgent: Stop my recurring payment and cancel the annual subscription plan.", "label": 0, "split": "test"}
+{"text": "Hello, Sync fails with error E9648 on my Android phone. Please help.", "label": 3, "split": "test"}
+{"text": "Good morning, Please resend the shipment because the box arrived damaged. Please help.", "label": 1, "split": "test"}
+{"text": "I need help. Stop my recurring payment and cancel the team account plan. Please respond today.", "label": 0, "split": "test"}
+{"text": "Payment failed but the money still left my bank account.", "label": 0, "split": "test"}
+{"text": "Good morning, I was charged twice for order C29432 and need a refund of $37.83. Please help.", "label": 0, "split": "test"}
+{"text": "I am locked out because two-factor authentication is not working. Any update would help.", "label": 2, "split": "test"}
+{"text": "Hi support team, Can you unlock my account after too many login attempts? This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Hey there, I cannot log in to my account after changing my password. Can you look into this?", "label": 2, "split": "test"}
+{"text": "I need a refund because the discount code was not applied to B86379. This is blocking my work.", "label": 0, "split": "test"}
+{"text": "Hey there, I keep getting error E9077 when exporting a report. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Thanks for your help. I need a refund because the discount code was not applied to G96105. Any update would help.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. Uploads hang at 90 percent and then fail. Please respond today.", "label": 3, "split": "test"}
+{"text": "Good morning, Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "test"}
+{"text": "Hello, My invoice for team account shows $322.20, but I only authorized $105.70.", "label": 0, "split": "test"}
+{"text": "I need help. The app crashes when I upload a PDF file larger than 25 MB. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "Thanks for your help. Data is not refreshing after I save a record. Any update would help.", "label": 3, "split": "test"}
+{"text": "Hi support team, I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "test"}
+{"text": "Urgent: Uploads hang at 90 percent and then fail.", "label": 3, "split": "test"}
+{"text": "Hello, I need to update my phone number for account recovery. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Urgent: Can you explain the extra fee on my card statement this month? Please help.", "label": 0, "split": "test"}
+{"text": "Urgent: The web page shows a blank screen in Firefox. Any update would help.", "label": 3, "split": "test"}
+{"text": "Hey there, Can you explain the extra fee on my card statement this month? Can you look into this?", "label": 0, "split": "test"}
+{"text": "Hi support team, Please resend the verification email to my new address. I need a quick fix.", "label": 2, "split": "test"}
+{"text": "Hey there, Please resend the verification email to my new address. Please help.", "label": 2, "split": "test"}
+{"text": "Hi support team, Someone accessed my account without permission. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Hey there, The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "test"}
+{"text": "Good morning, Please email a VAT invoice for order D83553 to my billing contact. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Hey there, I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "Hello, I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Following up again: I need a refund because the discount code was not applied to H13265. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Hello, Where is my package? Tracking for order F91465 has not updated in 10 days. Please respond today.", "label": 1, "split": "test"}
+{"text": "Following up again: Order E70149 is late and I need it by Friday. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Data is not refreshing after I save a record. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "Hey there, I need a refund because the discount code was not applied to H14159. Please respond today.", "label": 0, "split": "test"}
+{"text": "I need a refund because the discount code was not applied to C21247. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Hey there, Data is not refreshing after I save a record. Can you look into this?", "label": 3, "split": "test"}
+{"text": "I need help. I keep getting error E6648 when exporting a report. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "Hello, Can I schedule a new delivery window for Wednesday? Thanks.", "label": 1, "split": "test"}
+{"text": "I need help. The web page shows a blank screen in Safari. Please help.", "label": 3, "split": "test"}
+{"text": "Urgent: My account was signed out on every device and I cannot reset the password. Thanks.", "label": 2, "split": "test"}
+{"text": "Hi support team, Stop my recurring payment and cancel the Starter plan plan. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Hi support team, I am locked out because two-factor authentication is not working. Thanks.", "label": 2, "split": "test"}
+{"text": "I need help. Push notifications stopped working after the update. Thanks.", "label": 3, "split": "test"}
+{"text": "Urgent: I cannot connect to the API from the mobile app. Please help.", "label": 3, "split": "test"}
+{"text": "Hello, Where is my package? Tracking for order D40413 has not updated in 11 days. Any update would help.", "label": 1, "split": "test"}
+{"text": "The app crashes when I upload a CSV file larger than 25 MB. Please help.", "label": 3, "split": "test"}
+{"text": "I keep getting error E9382 when exporting a report. Thanks.", "label": 3, "split": "test"}
+{"text": "Thanks for your help. I cancelled my subscription in November but the payment still went through. Please respond today.", "label": 0, "split": "test"}
+{"text": "I need help. I want to upgrade to express delivery for order F96587. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "test"}
+{"text": "Good morning, Stop my recurring payment and cancel the premium add-on plan. Please respond today.", "label": 0, "split": "test"}
+{"text": "Urgent: Push notifications stopped working after the update. Thanks.", "label": 3, "split": "test"}
+{"text": "Following up again: How do I change the email address linked to my profile? Please respond today.", "label": 2, "split": "test"}
+{"text": "Thanks for your help. Push notifications stopped working after the update. Thanks.", "label": 3, "split": "test"}
+{"text": "I need help. Order H29848 is late and I need it by Monday. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Good morning, Someone accessed my account without permission. Thanks.", "label": 2, "split": "test"}
+{"text": "Hey there, The security code never arrives when I try to sign in. Please help.", "label": 2, "split": "test"}
+{"text": "Thanks for your help. My invoice for Pro plan shows $243.89, but I only authorized $179.54. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Hello, Please resend the shipment because the box arrived damaged. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Hello, Can you change the shipping address for order E22700 before dispatch? Please help.", "label": 1, "split": "test"}
+{"text": "Hello, The latest version freezes after I open the dashboard.", "label": 3, "split": "test"}
+{"text": "Following up again: Can you unlock my account after too many login attempts? Please respond today.", "label": 2, "split": "test"}
+{"text": "Hello, Payment failed but the money still left my bank account. Please help.", "label": 0, "split": "test"}
+{"text": "Please resend the shipment because the box arrived damaged. Any update would help.", "label": 1, "split": "test"}
+{"text": "Hi support team, Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "test"}
+{"text": "I need help. Uploads hang at 90 percent and then fail. Please help.", "label": 3, "split": "test"}
+{"text": "Following up again: I cannot connect to the API from the mobile app. Thanks.", "label": 3, "split": "test"}
+{"text": "Urgent: Please resend the shipment because the box arrived damaged. Can you look into this?", "label": 1, "split": "test"}
+{"text": "I need help. Push notifications stopped working after the update. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "Hey there, Please update my billing address and resend the receipt for B11715.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. The app crashes when I upload a CSV file larger than 10 MB. Please respond today.", "label": 3, "split": "test"}
+{"text": "Hi support team, I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "test"}
+{"text": "Urgent: Uploads hang at 90 percent and then fail. Can you look into this?", "label": 3, "split": "test"}
+{"text": "I need help. I cancelled my subscription in January but the payment still went through. Thanks.", "label": 0, "split": "test"}
+{"text": "Hi support team, Order A40147 is late and I need it by Monday. Thanks.", "label": 1, "split": "test"}
+{"text": "Hey there, I am locked out because two-factor authentication is not working. Please respond today.", "label": 2, "split": "test"}
+{"text": "Can you change the shipping address for order E44003 before dispatch? Any update would help.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. Payment failed but the money still left my bank account. Thanks.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. Where is my package? Tracking for order G59444 has not updated in 4 days. Please respond today.", "label": 1, "split": "test"}
+{"text": "I cancelled my subscription in March but the payment still went through. Please respond today.", "label": 0, "split": "test"}
+{"text": "Hi support team, I was charged twice for order A47287 and need a refund of $314.02.", "label": 0, "split": "test"}
+{"text": "Urgent: Please resend the shipment because the box arrived damaged. Please respond today.", "label": 1, "split": "test"}
+{"text": "Hey there, I cancelled my subscription in March but the payment still went through. Any update would help.", "label": 0, "split": "test"}
+{"text": "Good morning, Data is not refreshing after I save a record. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Hello, Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "test"}
+{"text": "Urgent: I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "test"}
+{"text": "I need help. Data is not refreshing after I save a record. Please help.", "label": 3, "split": "test"}
+{"text": "Hello, I keep getting error E4577 when exporting a report. Can you look into this?", "label": 3, "split": "test"}
+{"text": "I need help. The web page shows a blank screen in Firefox. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "Urgent: Why did the price of Pro plan increase on my latest invoice? Please respond today.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. I need a refund because the discount code was not applied to H80735. Can you look into this?", "label": 0, "split": "test"}
+{"text": "Following up again: Please email a VAT invoice for order B61879 to my billing contact. Thanks.", "label": 0, "split": "test"}
+{"text": "Hello, The web page shows a blank screen in Firefox. Please respond today.", "label": 3, "split": "test"}
+{"text": "Please resend the shipment because the box arrived damaged. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Following up again: Tracking says in transit but the courier cannot find my parcel. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Hi support team, Can you change the shipping address for order E17017 before dispatch? I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Hey there, Please email a VAT invoice for order A29231 to my billing contact. Please respond today.", "label": 0, "split": "test"}
+{"text": "Urgent: Part of my order is missing from the box that arrived today. Any update would help.", "label": 1, "split": "test"}
+{"text": "I need help. Please resend the verification email to my new address.", "label": 2, "split": "test"}
+{"text": "Hello, Payment failed but the money still left my bank account. Can you look into this?", "label": 0, "split": "test"}
+{"text": "Following up again: The app crashes when I upload a XLSX file larger than 10 MB. Please help.", "label": 3, "split": "test"}
+{"text": "Hi support team, Please delete my old profile and merge it with this account. Please help.", "label": 2, "split": "test"}
+{"text": "Urgent: I need a refund because the discount code was not applied to D52039. This is blocking my work.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. My account was signed out on every device and I cannot reset the password. Any update would help.", "label": 2, "split": "test"}
+{"text": "Following up again: Please email a VAT invoice for order F91937 to my billing contact. This is blocking my work.", "label": 0, "split": "test"}
+{"text": "Hello, I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "test"}
+{"text": "Hello, I was charged twice for order B42631 and need a refund of $206.98.", "label": 0, "split": "test"}
+{"text": "Good morning, Please resend the shipment because the box arrived damaged. Thanks.", "label": 1, "split": "test"}
+{"text": "Following up again: My delivery was marked as delivered but nothing arrived at my address. Thanks.", "label": 1, "split": "test"}
+{"text": "I need help. Part of my order is missing from the box that arrived today.", "label": 1, "split": "test"}
+{"text": "Good morning, Where is my package? Tracking for order D47997 has not updated in 4 days.", "label": 1, "split": "test"}
+{"text": "I need help. How do I change the email address linked to my profile? Can you look into this?", "label": 2, "split": "test"}
+{"text": "Please resend the shipment because the box arrived damaged. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Hey there, I want to upgrade to express delivery for order F47802. Thanks.", "label": 1, "split": "test"}
+{"text": "Hey there, Order A69488 is late and I need it by Friday. Please help.", "label": 1, "split": "test"}
+{"text": "Hello, Please update my billing address and resend the receipt for D36712.", "label": 0, "split": "test"}
+{"text": "Good morning, The integration returns a timeout error every few minutes. Thanks.", "label": 3, "split": "test"}
+{"text": "Good morning, Part of my order is missing from the box that arrived today. Thanks.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. Stop my recurring payment and cancel the team account plan. Please respond today.", "label": 0, "split": "test"}
+{"text": "Hello, Payment failed but the money still left my bank account.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. I was charged twice for order E89377 and need a refund of $299.78. Please help.", "label": 0, "split": "test"}
+{"text": "I need help. My invoice for Starter plan shows $119.66, but I only authorized $33.12. Please respond today.", "label": 0, "split": "test"}
+{"text": "Hi support team, Data is not refreshing after I save a record. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Urgent: My delivery was marked as delivered but nothing arrived at my address. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Thanks for your help. How do I change the email address linked to my profile? Please respond today.", "label": 2, "split": "test"}
+{"text": "Hello, I need a refund because the discount code was not applied to D30079. Please help.", "label": 0, "split": "test"}
+{"text": "Hello, Please resend the shipment because the box arrived damaged. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Can you explain the extra fee on my card statement this month?", "label": 0, "split": "test"}
+{"text": "Hi support team, Can you unlock my account after too many login attempts? Can you look into this?", "label": 2, "split": "test"}
+{"text": "I need help. The app crashes when I upload a XLSX file larger than 50 MB.", "label": 3, "split": "test"}
+{"text": "Urgent: Please resend the shipment because the box arrived damaged. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Hello, Can I schedule a new delivery window for this weekend? This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Urgent: Tracking says in transit but the courier cannot find my parcel. Any update would help.", "label": 1, "split": "test"}
+{"text": "Hi support team, Can you unlock my account after too many login attempts?", "label": 2, "split": "test"}
+{"text": "Urgent: I was charged twice for order E64246 and need a refund of $53.63. Thanks.", "label": 0, "split": "test"}
+{"text": "Good morning, I am locked out because two-factor authentication is not working. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Urgent: Please resend the shipment because the box arrived damaged. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Urgent: I need a refund because the discount code was not applied to D35237. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Hello, My account was signed out on every device and I cannot reset the password. Any update would help.", "label": 2, "split": "test"}
+{"text": "Please update my billing address and resend the receipt for A25493. This is blocking my work.", "label": 0, "split": "test"}
+{"text": "Urgent: I cannot connect to the API from the mobile app. Thanks.", "label": 3, "split": "test"}
+{"text": "Following up again: Please resend the shipment because the box arrived damaged. Please respond today.", "label": 1, "split": "test"}
+{"text": "Hey there, Can you unlock my account after too many login attempts? Thanks.", "label": 2, "split": "test"}
+{"text": "Following up again: Payment failed but the money still left my bank account. Please respond today.", "label": 0, "split": "test"}
+{"text": "Following up again: Please resend the verification email to my new address. Any update would help.", "label": 2, "split": "test"}
+{"text": "Hi support team, Data is not refreshing after I save a record. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "Good morning, I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "test"}
+{"text": "Hello, I need to update my phone number for account recovery. I need a quick fix.", "label": 2, "split": "test"}
+{"text": "The app crashes when I upload a XLSX file larger than 100 MB. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "I need help. I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "test"}
+{"text": "Following up again: Where is my package? Tracking for order F36626 has not updated in 4 days. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Following up again: Can you unlock my account after too many login attempts? Please respond today.", "label": 2, "split": "test"}
+{"text": "Thanks for your help. The app crashes when I upload a XLSX file larger than 100 MB.", "label": 3, "split": "test"}
+{"text": "Good morning, Stop my recurring payment and cancel the Starter plan plan. This is blocking my work.", "label": 0, "split": "test"}
+{"text": "I need help. Stop my recurring payment and cancel the team account plan. Thanks.", "label": 0, "split": "test"}
+{"text": "Hello, I am locked out because two-factor authentication is not working. Please help.", "label": 2, "split": "test"}
+{"text": "Hello, Can you unlock my account after too many login attempts? This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Good morning, I want to upgrade to express delivery for order B94255. Any update would help.", "label": 1, "split": "test"}
+{"text": "I need help. Where is my package? Tracking for order E34598 has not updated in 3 days. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "The web page shows a blank screen in Chrome. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Thanks for your help. Payment failed but the money still left my bank account. Any update would help.", "label": 0, "split": "test"}
+{"text": "I want to upgrade to express delivery for order F38873. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "I need help. Can you unlock my account after too many login attempts? I need a quick fix.", "label": 2, "split": "test"}
+{"text": "Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "test"}
+{"text": "Hey there, Please update my billing address and resend the receipt for F56346. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Following up again: My delivery was marked as delivered but nothing arrived at my address. Thanks.", "label": 1, "split": "test"}
+{"text": "Urgent: Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "test"}
+{"text": "Good morning, Uploads hang at 90 percent and then fail. Thanks.", "label": 3, "split": "test"}
+{"text": "Thanks for your help. The web page shows a blank screen in Safari. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Urgent: The latest version freezes after I open the dashboard. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "Where is my package? Tracking for order H76532 has not updated in 14 days. Any update would help.", "label": 1, "split": "test"}
+{"text": "Urgent: Please email a VAT invoice for order C69558 to my billing contact. Can you look into this?", "label": 0, "split": "test"}
+{"text": "Hi support team, Where is my package? Tracking for order E43743 has not updated in 11 days. Thanks.", "label": 1, "split": "test"}
+{"text": "Hello, Why did the price of Pro plan increase on my latest invoice? Please help.", "label": 0, "split": "test"}
+{"text": "Hi support team, Someone accessed my account without permission. Any update would help.", "label": 2, "split": "test"}
+{"text": "Good morning, How do I change the email address linked to my profile? Please help.", "label": 2, "split": "test"}
+{"text": "I need help. Please delete my old profile and merge it with this account. Thanks.", "label": 2, "split": "test"}
+{"text": "Hello, Please resend the shipment because the box arrived damaged. Thanks.", "label": 1, "split": "test"}
+{"text": "Hello, Please resend the verification email to my new address.", "label": 2, "split": "test"}
+{"text": "Hi support team, I need to update my phone number for account recovery. Thanks.", "label": 2, "split": "test"}
+{"text": "Hey there, Stop my recurring payment and cancel the premium add-on plan. This is blocking my work.", "label": 0, "split": "test"}
+{"text": "Hello, I cannot log in to my account after changing my password. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Hey there, The integration returns a timeout error every few minutes. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "Urgent: Please resend the verification email to my new address. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Following up again: I need a refund because the discount code was not applied to B72371. Please respond today.", "label": 0, "split": "test"}
+{"text": "Hi support team, Order H79062 is late and I need it by tomorrow. Please respond today.", "label": 1, "split": "test"}
+{"text": "Good morning, Uploads hang at 90 percent and then fail. Any update would help.", "label": 3, "split": "test"}
+{"text": "I need help. The latest version freezes after I open the dashboard. Please respond today.", "label": 3, "split": "test"}
+{"text": "Following up again: How do I change the email address linked to my profile? Any update would help.", "label": 2, "split": "test"}
+{"text": "Hi support team, I need a refund because the discount code was not applied to B96283. Thanks.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. I keep getting error E6687 when exporting a report. Please respond today.", "label": 3, "split": "test"}
+{"text": "I am locked out because two-factor authentication is not working.", "label": 2, "split": "test"}
+{"text": "I keep getting error E1394 when exporting a report. Can you look into this?", "label": 3, "split": "test"}
+{"text": "How do I change the email address linked to my profile? Can you look into this?", "label": 2, "split": "test"}
+{"text": "Hey there, Stop my recurring payment and cancel the team account plan. Can you look into this?", "label": 0, "split": "test"}
+{"text": "Where is my package? Tracking for order D74691 has not updated in 3 days. Thanks.", "label": 1, "split": "test"}
+{"text": "Hello, I need to update my phone number for account recovery.", "label": 2, "split": "test"}
+{"text": "Hey there, I cannot connect to the API from the mobile app. Please respond today.", "label": 3, "split": "test"}
+{"text": "Urgent: The web page shows a blank screen in Chrome.", "label": 3, "split": "test"}
+{"text": "I was charged twice for order C33414 and need a refund of $456.04. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Part of my order is missing from the box that arrived today. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Following up again: The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "test"}
+{"text": "The web page shows a blank screen in Chrome. Please respond today.", "label": 3, "split": "test"}
+{"text": "Good morning, The security code never arrives when I try to sign in. Please respond today.", "label": 2, "split": "test"}
+{"text": "I need help. The web page shows a blank screen in Edge. Any update would help.", "label": 3, "split": "test"}
+{"text": "I need help. Can you unlock my account after too many login attempts? Please help.", "label": 2, "split": "test"}
+{"text": "Hi support team, The security code never arrives when I try to sign in. Any update would help.", "label": 2, "split": "test"}
+{"text": "Urgent: Can you change the shipping address for order E92344 before dispatch? This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Hey there, Push notifications stopped working after the update.", "label": 3, "split": "test"}
+{"text": "Hey there, Please resend the verification email to my new address. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "Following up again: I need to update my phone number for account recovery. Please respond today.", "label": 2, "split": "test"}
+{"text": "Hey there, Can you change the shipping address for order E15730 before dispatch? This is blocking my work.", "label": 1, "split": "test"}
+{"text": "I keep getting error E9930 when exporting a report. Please respond today.", "label": 3, "split": "test"}
+{"text": "Thanks for your help. Push notifications stopped working after the update. Thanks.", "label": 3, "split": "test"}
+{"text": "I need help. Please resend the verification email to my new address. Can you look into this?", "label": 2, "split": "test"}
+{"text": "Good morning, Tracking says in transit but the courier cannot find my parcel. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Someone accessed my account without permission. Please help.", "label": 2, "split": "test"}
+{"text": "I need help. Payment failed but the money still left my bank account. This is blocking my work.", "label": 0, "split": "test"}
+{"text": "I need help. I cannot connect to the API from the mobile app.", "label": 3, "split": "test"}
+{"text": "Push notifications stopped working after the update. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "Someone accessed my account without permission. Please respond today.", "label": 2, "split": "test"}
+{"text": "Following up again: Part of my order is missing from the box that arrived today. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Following up again: I want to upgrade to express delivery for order H37606. Thanks.", "label": 1, "split": "test"}
+{"text": "Following up again: Someone accessed my account without permission. Any update would help.", "label": 2, "split": "test"}
+{"text": "I need help. Can you explain the extra fee on my card statement this month? Thanks.", "label": 0, "split": "test"}
+{"text": "Following up again: Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "test"}
+{"text": "Following up again: The web page shows a blank screen in Safari. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Hello, Please resend the verification email to my new address. Thanks.", "label": 2, "split": "test"}
+{"text": "Thanks for your help. I cannot connect to the API from the mobile app. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "I need help. The security code never arrives when I try to sign in. Thanks.", "label": 2, "split": "test"}
+{"text": "Good morning, Can you change the shipping address for order G82999 before dispatch? Any update would help.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. Push notifications stopped working after the update. Thanks.", "label": 3, "split": "test"}
+{"text": "I need help. Someone accessed my account without permission. Please help.", "label": 2, "split": "test"}
+{"text": "Hello, Uploads hang at 90 percent and then fail. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "Hi support team, How do I change the email address linked to my profile? Any update would help.", "label": 2, "split": "test"}
+{"text": "Following up again: Part of my order is missing from the box that arrived today. Please help.", "label": 1, "split": "test"}
+{"text": "Hi support team, My invoice for team account shows $425.88, but I only authorized $160.55. Any update would help.", "label": 0, "split": "test"}
+{"text": "Can I schedule a new delivery window for Friday? Please help.", "label": 1, "split": "test"}
+{"text": "Hi support team, The web page shows a blank screen in Chrome. Please help.", "label": 3, "split": "test"}
+{"text": "I need to update my phone number for account recovery. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "The web page shows a blank screen in Firefox. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "Thanks for your help. I was charged twice for order G56945 and need a refund of $379.17. Any update would help.", "label": 0, "split": "test"}
+{"text": "Urgent: Push notifications stopped working after the update. Please help.", "label": 3, "split": "test"}
+{"text": "I need help. I cannot connect to the API from the mobile app. Any update would help.", "label": 3, "split": "test"}
+{"text": "Following up again: I cancelled my subscription in March but the payment still went through. Please respond today.", "label": 0, "split": "test"}
+{"text": "Urgent: Stop my recurring payment and cancel the premium add-on plan. Can you look into this?", "label": 0, "split": "test"}
+{"text": "I need help. I keep getting error E9418 when exporting a report.", "label": 3, "split": "test"}
+{"text": "I need help. The app crashes when I upload a PDF file larger than 10 MB. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Hello, Push notifications stopped working after the update. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "Urgent: The courier left my parcel at the wrong door yesterday. Please help.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. Can you explain the extra fee on my card statement this month? Please respond today.", "label": 0, "split": "test"}
+{"text": "Following up again: Can you explain the extra fee on my card statement this month? Any update would help.", "label": 0, "split": "test"}
+{"text": "I need help. I need a refund because the discount code was not applied to F72410. Can you look into this?", "label": 0, "split": "test"}
+{"text": "I need help. I am locked out because two-factor authentication is not working. Can you look into this?", "label": 2, "split": "test"}
+{"text": "Good morning, I cannot connect to the API from the mobile app. I need a quick fix.", "label": 3, "split": "test"}
+{"text": "I cannot connect to the API from the mobile app. Can you look into this?", "label": 3, "split": "test"}
+{"text": "Good morning, I cannot log in to my account after changing my password. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "I am locked out because two-factor authentication is not working. Thanks.", "label": 2, "split": "test"}
+{"text": "Hi support team, Uploads hang at 90 percent and then fail. Please help.", "label": 3, "split": "test"}
+{"text": "I need help. Where is my package? Tracking for order F63480 has not updated in 12 days. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. I cannot log in to my account after changing my password.", "label": 2, "split": "test"}
+{"text": "Thanks for your help. Order A26293 is late and I need it by tomorrow. Any update would help.", "label": 1, "split": "test"}
+{"text": "Urgent: I need a refund because the discount code was not applied to B68355. Please help.", "label": 0, "split": "test"}
+{"text": "Following up again: Can you unlock my account after too many login attempts?", "label": 2, "split": "test"}
+{"text": "Thanks for your help. My delivery was marked as delivered but nothing arrived at my address. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Hi support team, Someone accessed my account without permission. Any update would help.", "label": 2, "split": "test"}
+{"text": "Thanks for your help. Someone accessed my account without permission. Any update would help.", "label": 2, "split": "test"}
+{"text": "Hey there, Can you change the shipping address for order A64808 before dispatch? Any update would help.", "label": 1, "split": "test"}
+{"text": "Following up again: Where is my package? Tracking for order D66431 has not updated in 7 days. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "I need help. Can you change the shipping address for order G82651 before dispatch? Any update would help.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. I want to upgrade to express delivery for order D27284. Can you look into this?", "label": 1, "split": "test"}
+{"text": "Urgent: I was charged twice for order H98538 and need a refund of $34.13. Thanks.", "label": 0, "split": "test"}
+{"text": "The integration returns a timeout error every few minutes. Please help.", "label": 3, "split": "test"}
+{"text": "Good morning, I keep getting error E9932 when exporting a report. Please help.", "label": 3, "split": "test"}
+{"text": "The courier left my parcel at the wrong door yesterday. Can you look into this?", "label": 1, "split": "test"}
+{"text": "I need help. My account was signed out on every device and I cannot reset the password. Thanks.", "label": 2, "split": "test"}
+{"text": "I need help. Where is my package? Tracking for order H15587 has not updated in 2 days. Please respond today.", "label": 1, "split": "test"}
+{"text": "Following up again: Can I schedule a new delivery window for this weekend? Any update would help.", "label": 1, "split": "test"}
+{"text": "I need help. Part of my order is missing from the box that arrived today. I need a quick fix.", "label": 1, "split": "test"}
+{"text": "Thanks for your help. Why did the price of annual subscription increase on my latest invoice? I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. The courier left my parcel at the wrong door yesterday. Please respond today.", "label": 1, "split": "test"}
+{"text": "Hey there, I want to upgrade to express delivery for order A39418. This is blocking my work.", "label": 1, "split": "test"}
+{"text": "Following up again: How do I change the email address linked to my profile?", "label": 2, "split": "test"}
+{"text": "Sync fails with error E7268 on my MacBook. This is blocking my work.", "label": 3, "split": "test"}
+{"text": "Hi support team, I want to upgrade to express delivery for order G88360. Please help.", "label": 1, "split": "test"}
+{"text": "Good morning, I want to upgrade to express delivery for order B12790. Please respond today.", "label": 1, "split": "test"}
+{"text": "Payment failed but the money still left my bank account. Please help.", "label": 0, "split": "test"}
+{"text": "Hi support team, Can you explain the extra fee on my card statement this month? Please help.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. Stop my recurring payment and cancel the Pro plan plan. I need a quick fix.", "label": 0, "split": "test"}
+{"text": "Hi support team, My invoice for Pro plan shows $42.37, but I only authorized $129.17. Thanks.", "label": 0, "split": "test"}
+{"text": "Thanks for your help. Why did the price of annual subscription increase on my latest invoice? This is blocking my work.", "label": 0, "split": "test"}
+{"text": "Following up again: Payment failed but the money still left my bank account. Any update would help.", "label": 0, "split": "test"}
+{"text": "Hello, I need to update my phone number for account recovery. Any update would help.", "label": 2, "split": "test"}
+{"text": "Following up again: The security code never arrives when I try to sign in. This is blocking my work.", "label": 2, "split": "test"}
+{"text": "I need help. Can you explain the extra fee on my card statement this month? Please help.", "label": 0, "split": "test"}
+{"text": "Good morning, Part of my order is missing from the box that arrived today. Any update would help.", "label": 1, "split": "test"}
+{"text": "I want to upgrade to express delivery for order H98978. Please help.", "label": 1, "split": "test"}
